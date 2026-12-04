@@ -1,7 +1,7 @@
 # 이거사면인생바뀜 · 전편 상품 모음
 
 유튜브 쇼핑 쇼츠 채널 **이거사면인생바뀜**(https://www.youtube.com/@lifechange_pick)의
-EP.01~EP.16에 소개한 상품 42개를 한 페이지에서 다시 찾아볼 수 있게 모은 안내 페이지입니다.
+EP.01~EP.17에 소개한 상품 43개를 한 페이지에서 다시 찾아볼 수 있게 모은 안내 페이지입니다.
 
 - 라이브: https://peem931029-cell.github.io/lifechange-pick/
 - 구성: `index.html` (단일 파일, CSS·JS 포함) + `assets/` (상품 썸네일 240×240 webp)
