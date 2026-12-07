@@ -233,8 +233,8 @@ __CSS__
     <h1>영상에 나온 갓성비 아이템,<br>한 페이지에 모았습니다</h1>
     <p class="lead">직접 써보고 고른 자취·생활 아이템. 영상에 나온 상품과 가격을 그대로 옮겼으니, 필요한 것만 골라 보세요.</p>
     <div class="stats">
-      <span class="st"><b>19</b>편</span>
-      <span class="st"><b>45</b>개 상품</span>
+      <span class="st"><b>20</b>편</span>
+      <span class="st"><b>46</b>개 상품</span>
       <a class="yt" href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener">유튜브 채널 ↗</a>
     </div>
   </div>
@@ -251,12 +251,12 @@ __CSS__
       <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품명·테마·화수 검색 (예: 가습기)" aria-label="상품 검색">
       <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
-    <div class="chips" role="group" aria-label="테마 필터"><button class="chip is-on" type="button" data-tag="전체">전체</button><button class="chip" type="button" data-tag="선물·디퓨저">선물·디퓨저</button><button class="chip" type="button" data-tag="침실·난방">침실·난방</button><button class="chip" type="button" data-tag="자취·조명">자취·조명</button><button class="chip" type="button" data-tag="제습·결로">제습·결로</button><button class="chip" type="button" data-tag="거실·카펫">거실·카펫</button><button class="chip" type="button" data-tag="손님맞이">손님맞이</button><button class="chip" type="button" data-tag="주방·기름때">주방·기름때</button><button class="chip" type="button" data-tag="데스크·선정리">데스크·선정리</button><button class="chip" type="button" data-tag="창문·문틈">창문·문틈</button><button class="chip" type="button" data-tag="옷장·수납">옷장·수납</button><button class="chip" type="button" data-tag="현관·신발장">현관·신발장</button><button class="chip" type="button" data-tag="냉장고">냉장고</button><button class="chip" type="button" data-tag="싱크대">싱크대</button><button class="chip" type="button" data-tag="욕실">욕실</button><button class="chip" type="button" data-tag="빨래">빨래</button><button class="chip" type="button" data-tag="먼지·털">먼지·털</button><button class="chip" type="button" data-tag="온열">온열</button><button class="chip" type="button" data-tag="가습기">가습기</button></div>
+    <div class="chips" role="group" aria-label="테마 필터"><button class="chip is-on" type="button" data-tag="전체">전체</button><button class="chip" type="button" data-tag="선물·디퓨저">선물·디퓨저</button><button class="chip" type="button" data-tag="침실·난방">침실·난방</button><button class="chip" type="button" data-tag="자취·조명">자취·조명</button><button class="chip" type="button" data-tag="제습·결로">제습·결로</button><button class="chip" type="button" data-tag="거실·카펫">거실·카펫</button><button class="chip" type="button" data-tag="손님맞이">손님맞이</button><button class="chip" type="button" data-tag="주방·기름때">주방·기름때</button><button class="chip" type="button" data-tag="데스크·선정리">데스크·선정리</button><button class="chip" type="button" data-tag="창문·문틈">창문·문틈</button><button class="chip" type="button" data-tag="옷장·수납">옷장·수납</button><button class="chip" type="button" data-tag="현관·신발장">현관·신발장</button><button class="chip" type="button" data-tag="냉장고">냉장고</button><button class="chip" type="button" data-tag="싱크대">싱크대</button><button class="chip" type="button" data-tag="욕실">욕실</button><button class="chip" type="button" data-tag="빨래">빨래</button><button class="chip" type="button" data-tag="먼지·털">먼지·털</button><button class="chip" type="button" data-tag="온열">온열</button><button class="chip" type="button" data-tag="가습기">가습기</button><button class="chip" type="button" data-tag="보풀제거기">보풀제거기</button></div>
   </div>
 </div>
 
 <main class="wrap">
-  <p class="meta-line"><span id="count">전체 19편 · 45개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
+  <p class="meta-line"><span id="count">전체 20편 · 46개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
 __PRODUCTS__
   <div class="empty" id="empty"><b>찾는 상품이 없어요</b>다른 단어로 검색하거나 ‘전체’를 눌러보세요.</div>
   <a class="xlink xlink-end" href="calc/">
@@ -279,7 +279,7 @@ __PRODUCTS__
       <a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener"><span aria-hidden="true">📺</span>@lifechange_pick</a>
       <a href="https://www.threads.com/@piem92" target="_blank" rel="noopener"><span aria-hidden="true">🧵</span>스레드 @piem92</a>
     </nav>
-    <p><b>상품 안내</b> — 이 페이지는 채널 영상 EP.01~EP.19에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
+    <p><b>상품 안내</b> — 이 페이지는 채널 영상 EP.01~EP.20에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
     <p><b>쿠팡 파트너스 고지</b> — 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p><b>면책</b> — 상품 정보·가격·재고·상품평 수는 쿠팡 판매 페이지 기준이며 시점에 따라 달라질 수 있습니다. 구매 결정과 책임은 구매자에게 있습니다.</p>
     <p class="f-meta">최종 업데이트 2026-12-07 · © 2026 생활 꿀템 Pick</p>
