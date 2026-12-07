@@ -17,6 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5a1f'/%3E%3Ctext x='32' y='45' font-size='36' font-family='sans-serif' font-weight='900' fill='%23fff' text-anchor='middle'%3E이%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="dns-prefetch" href="//link.coupang.com">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -52,6 +53,17 @@ h1{margin:10px 0 6px;font-size:25px;line-height:1.25;font-weight:900;letter-spac
 /* disclosure */
 .notice{margin:14px 0 0;background:#fff;border:1px solid #ffdccd;border-radius:12px;padding:11px 13px;font-size:12px;line-height:1.55;color:var(--ink-2)}
 .notice b{color:var(--brand-ink)}
+
+/* 계산기 허브 크로스링크 */
+.xlink{display:flex;align-items:center;gap:10px;margin:10px 0 0;background:#eef3ff;border:1px solid #d5e1ff;border-radius:12px;padding:10px 12px}
+.xlink .k{flex:0 0 auto;font-size:10.5px;font-weight:900;color:#1546a8;background:#fff;border-radius:6px;padding:3px 6px;letter-spacing:0}
+.xlink .t{flex:1;min-width:0;font-size:12.5px;font-weight:700;color:#1b2a4a;line-height:1.35}
+.xlink .t b{color:#1546a8}
+.xlink .ar{flex:0 0 auto;color:#1546a8;font-weight:900}
+.xlink-end{margin:16px 0 4px}
+.card{scroll-margin-top:118px}
+@keyframes flash{0%{box-shadow:0 0 0 3px rgba(28,91,216,.35)}100%{box-shadow:0 1px 3px rgba(17,18,22,.04)}}
+.card.flash{animation:flash 1.6s ease-out}
 
 /* search */
 .search{position:sticky;top:0;z-index:20;background:rgba(244,244,246,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:10px 0 8px;border-bottom:1px solid var(--line)}
@@ -114,6 +126,10 @@ footer a{color:var(--brand-ink);font-weight:600}
   :root{--ink:#f2f2f4;--ink-2:#b6b9c1;--ink-3:#8b8f99;--bg:#101114;--card:#191a1e;--line:#26272d;--brand-soft:#3a1c11}
   .hero{background:linear-gradient(160deg,#191a1e 0%,#221610 62%,#2c1a12 100%)}
   .notice{background:#191a1e;border-color:#3d2418}
+  .xlink{background:#17233c;border-color:#2a3b5e}
+  .xlink .k{background:#1f2b47;color:#8ab2ff}
+  .xlink .t{color:#dbe4f5}
+  .xlink .t b,.xlink .ar{color:#8ab2ff}
   .search{background:rgba(16,17,20,.92)}
   .search-box,.chip{background:#191a1e}
   .chip.is-on{background:#f2f2f4;border-color:#f2f2f4;color:#101114}
@@ -144,6 +160,14 @@ footer a{color:var(--brand-ink);font-weight:600}
   <p class="notice"><b>쿠팡 파트너스 고지</b> — 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 </div>
 
+<div class="wrap">
+  <a class="xlink" href="calc/">
+    <span class="k">계산기</span>
+    <span class="t">2026 직장인·사장님 필수 계산기 12선 <b>바로 가기</b></span>
+    <span class="ar" aria-hidden="true">→</span>
+  </a>
+</div>
+
 <div class="search">
   <div class="wrap">
     <div class="search-box">
@@ -159,7 +183,7 @@ footer a{color:var(--brand-ink);font-weight:600}
   <p class="meta-line"><span id="count">전체 19편 · 45개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
   <div id="list">
 
-    <article class="card" data-ep="19" data-tag="가습기"
+    <article class="card" data-ep="19" id="ep19" data-tag="가습기"
              data-search="EP.19 19 가습기 생수병가습기 초음파가습기 원룸가습기 겨울가습기 물병가습기 홈플래닛 GO-2080C 겨울 원룸 목 칼칼, 물병 꽂는 가습기 2만 4,990원 #shorts 홈플래닛 생수병 가습기 GO-2080C (화이트)">
       <header class="card-head">
         <div class="ep-badge">EP.19<time datetime="2026-12-06">12.06</time></div>
@@ -186,7 +210,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="18" data-tag="선물·디퓨저"
+    <article class="card" data-ep="18" id="ep18" data-tag="선물·디퓨저"
              data-search="EP.18 18 선물·디퓨저 디퓨저 선물세트 집들이선물 크리스마스선물 연말선물 방향제 쿤달 시그니처 퍼퓸 디퓨저 베이비파우더 500ml 3병 집들이 선물 고민 끝, 2만 6,600원 디퓨저 3병 #shorts">
       <header class="card-head">
         <div class="ep-badge">EP.18<time datetime="2026-12-05">12.05</time></div>
@@ -213,7 +237,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="17" data-tag="자취·조명"
+    <article class="card" data-ep="17" id="ep17" data-tag="자취·조명"
              data-search="EP.17 17 자취·조명 무선 LED 스탠드 무드등 충전식 스탠드 원룸 책상 콘센트 하나뿐인 원룸 친구가 자취방 와서 물어본 2만 원 무선 스탠드 #shorts 코멧 무선 LED 스탠드 침실 무드 조명">
       <header class="card-head">
         <div class="ep-badge">EP.17<time datetime="2026-12-04">12.04</time></div>
@@ -240,7 +264,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="16" data-tag="침실·난방"
+    <article class="card" data-ep="16" id="ep16" data-tag="침실·난방"
              data-search="EP.16 16 겨울 침실 난방텐트 핫방 원터치 난방텐트 침실·난방 이불 속 냉기 침대 위 2만 7천 원 난방텐트로 이불 속 냉기 끝 #shorts 핫방 프리미엄 원터치 모던 난방텐트 2인용 + 보관가방">
       <header class="card-head">
         <div class="ep-badge">EP.16<time datetime="2026-12-03">12.03</time></div>
@@ -267,7 +291,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="15" data-tag="제습·결로"
+    <article class="card" data-ep="15" id="ep15" data-tag="제습·결로"
              data-search="EP.15 15 12월 결로·곰팡이 제습제 습기제거제 제습·결로 창문 물 고임 창문 결로·곰팡이, 2만 5천 원으로 끝 | 개당 694원 습기제거제 36개 #shorts 홈플래닛 습기제거제, 260g, 36개">
       <header class="card-head">
         <div class="ep-badge">EP.15<time datetime="2026-12-02">12.02</time></div>
@@ -294,7 +318,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="14" data-tag="거실·카펫"
+    <article class="card" data-ep="14" id="ep14" data-tag="거실·카펫"
              data-search="EP.14 14 겨울 거실 바닥 카펫 BRINCH 극세사 논슬립 카펫 거실·카펫 12월 거실 바닥 3만 원대로 거실 냉기 끝낸 카펫 | 양말 두 켤레 신던 바닥 #shorts BRINCH 패턴 극세사 먼지없는 논슬립 카펫 BR-93, 색상 9313, 120×160cm">
       <header class="card-head">
         <div class="ep-badge">EP.14<time datetime="2026-12-01">12.01</time></div>
@@ -321,7 +345,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="13" data-tag="손님맞이"
+    <article class="card" data-ep="13" id="ep13" data-tag="손님맞이"
              data-search="EP.13 13 12월 손님맞이 3종 바닥 토퍼 · 플리스 담요 · 폼 클리너 손님맞이 손님 잘 자리 12월 손님맞이 3종, 늦게 살수록 손해 | 6만 5천 원대로 끝내는 거실·소파 관리 #shorts 리보아 사계절 바닥 침대 토퍼 매트리스 요매트 10cm, SS 120×200cm, 그레이 오리고 플리스 블랭킷, M 125×175cm, 샌디글로우 버블싹 폼 클리너, 500ml, 1개">
       <header class="card-head">
         <div class="ep-badge">EP.13<time datetime="2026-11-30">11.30</time></div>
@@ -364,7 +388,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="12" data-tag="주방·기름때"
+    <article class="card" data-ep="12" id="ep12" data-tag="주방·기름때"
              data-search="EP.12 12 주방 기름때·후드 3종 핑크파워 클리너 · 후드 커버 · 기름때 방지 매트 주방·기름때 주방 기름때 3종, 늦게 살수록 손해 | 2만 2천 원으로 끝내는 후드·가스레인지 청소 #shorts 홈스타 핑크파워 주방 기름 찌든때 클리너, 750ml, 1개 코멧 키친 가스레인지 후드 커버(자석8p 밸크로), 10m, 1개 해피무드 가스레인지 기름때 방지 매트 원형, 23×23cm, 30개">
       <header class="card-head">
         <div class="ep-badge">EP.12<time datetime="2026-11-29">11.29</time></div>
@@ -407,7 +431,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="11" data-tag="데스크·선정리"
+    <article class="card" data-ep="11" id="ep11" data-tag="데스크·선정리"
              data-search="EP.11 11 데스크 선정리 3종 멀티탭 정리함 · 케이블 홀더 · 멀티탭 선반 데스크·선정리 책상 선정리 3종, 늦게 살수록 손해 | 2만 2,210원으로 끝내는 멀티탭·전선 정리 #shorts 코멧 멀티탭 케이블 정리함, 화이트, 1개 탐사 케이블 정리 홀더 5구, 3개, 화이트 센스2030 멀티탭 정리선반 ㄷ형, 1개, 화이트">
       <header class="card-head">
         <div class="ep-badge">EP.11<time datetime="2026-11-28">11.28</time></div>
@@ -450,7 +474,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="10" data-tag="창문·문틈"
+    <article class="card" data-ep="10" id="ep10" data-tag="창문·문틈"
              data-search="EP.10 10 겨울 창문 냉기·문틈·결로 3종 단열뽁뽁이 · 우레탄 문풍지 · 결로방지 테이프 창문·문틈 겨울 창문 3종, 늦게 살수록 손해 | 2만 원으로 끝내는 창문 냉기·문틈·결로 #shorts 코멧 국내생산 프린트 감성 단열뽁뽁이 100cm x 5m, 1개 코멧 국내생산 사계절 우레탄 문풍지 3M, 5개 코멧 결로방지 물흡수 테이프 5cm x 5m, 1개">
       <header class="card-head">
         <div class="ep-badge">EP.10<time datetime="2026-11-27">11.27</time></div>
@@ -493,7 +517,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="09" data-tag="옷장·수납"
+    <article class="card" data-ep="09" id="ep09" data-tag="옷장·수납"
              data-search="EP.09 09 겨울 옷장·이불 수납 3종 압축팩 · 논슬립 옷걸이 · 이불 케이스 옷장·수납 겨울 패딩 꺼내려다 옷장이 터집니다, 2만 6,450원으로 끝냈습니다 | 겨울 옷장·이불 수납 3종 #shorts 코멧 이불 압축팩 8개입 + 전용 펌프 세트, 중형 70×100cm 코멧 코팅 논슬립 옷걸이, 그레이, 30개 코멧 홈 방수 이불 케이스 특대형 70×50×28cm, 그레이, 2개">
       <header class="card-head">
         <div class="ep-badge">EP.09<time datetime="2026-11-26">11.26</time></div>
@@ -536,7 +560,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="08" data-tag="현관·신발장"
+    <article class="card" data-ep="08" id="ep08" data-tag="현관·신발장"
              data-search="EP.08 08 현관·신발장 정리 3종 틈새 슈즈렉 · 신발 건조기 · 코일 매트 현관·신발장 현관 문 열면 신발이 넘칩니다, 4만 8,620원으로 끝냈습니다 | 현관·신발장 정리 3종 #shorts 에어라벨 초슬림 틈새 신발장 높이조절 슈즈렉, 노블 블랙, 12개 소싱 제로 신발 건조기 DSHJ-S-1904 265g, 애쉬 순수 코일 현관매트 60×90cm 두께 20mm, 그레이+블랙, 1개">
       <header class="card-head">
         <div class="ep-badge">EP.08<time datetime="2026-11-25">11.25</time></div>
@@ -579,7 +603,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="07" data-tag="냉장고"
+    <article class="card" data-ep="07" id="ep07" data-tag="냉장고"
              data-search="EP.07 07 냉장고 정리 3종 밀폐용기 · 정리 트레이 · 에그트레이 냉장고 냉장고 문 열면 제일 앞이 유통기한 반찬통, 3만 5,890원으로 끝냈습니다 | 냉장고 정리 3종 #shorts 코멧 국내생산 BPA FREE 밀폐용기 10조 세트 코멧 냉장고 정리 트레이, 투명, 10개 코멧 키친 심플 서랍형 에그트레이 32구">
       <header class="card-head">
         <div class="ep-badge">EP.07<time datetime="2026-11-24">11.24</time></div>
@@ -622,7 +646,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="06" data-tag="싱크대"
+    <article class="card" data-ep="06" id="ep06" data-tag="싱크대"
              data-search="EP.06 06 싱크대 정리 3종 물막이 · 수세미 거치대 · 식기건조 매트 싱크대 설거지 끝나면 싱크대가 물바다, 2만 6,490원으로 끝냈습니다 | 싱크대 정리 3종 #shorts 달팽이리빙 퀴진드마망 실리콘 씽크대 물막이, 크림화이트, 1개 헤인느 올스텐 자동 물빠짐 수세미 거치대, 스텐, 1개 코멧 실리콘 물빠짐 식기건조 매트 특대형, 1개, 1단">
       <header class="card-head">
         <div class="ep-badge">EP.06<time datetime="2026-11-22">11.22</time></div>
@@ -665,7 +689,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="05" data-tag="욕실"
+    <article class="card" data-ep="05" id="ep05" data-tag="욕실"
              data-search="EP.05 05 욕실 물때·녹물·냄새 3종 필터 샤워기 · 물때 클리너 · 하수구 트랩 욕실 욕실 물때·냄새, 2만 700원으로 끝냈습니다 | 욕실 3종 갓성비 #shorts 코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입, 실버, 1개 홈스타 핑크파워 샤워부스 찌든 물때 클리너, 750ml, 1개 탐사 프리미엄 크롬도금 냄새차단 하수구 트랩, 크롬실버">
       <header class="card-head">
         <div class="ep-badge">EP.05<time datetime="2026-11-21">11.21</time></div>
@@ -708,7 +732,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="04" data-tag="빨래"
+    <article class="card" data-ep="04" id="ep04" data-tag="빨래"
              data-search="EP.04 04 겨울 실내 빨래 3종 빨래건조대 · 서큘레이터 · 습기제거제 빨래 빨래 사흘째 축축, 4만 8천 원으로 끝냈습니다 | 겨울 빨래 3종 #shorts 코멧 이동접이식 빨래건조대 특대형, 혼합색상, 1개 홈플래닛 탁상용 회전형 에어 서큘레이터, FC8-3A, 화이트 흡습면이 넓어 제습이 빠른 코멧 와이드 습기제거제, 250g, 6개">
       <header class="card-head">
         <div class="ep-badge">EP.04<time datetime="2026-11-20">11.20</time></div>
@@ -751,7 +775,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="03" data-tag="먼지·털"
+    <article class="card" data-ep="03" id="ep03" data-tag="먼지·털"
              data-search="EP.03 03 겨울 먼지·털 3종 핸디 청소기 · 침구 청소기 · 테이프 클리너 먼지·털 이불 털어도 남는 먼지, 10만 7천 원으로 끝냈습니다 | 겨울 먼지·털 3종 #shorts 클래파 DC모터 다용도 미니 핸디형 무선청소기, 그레이, BVC-H10 샤오미 먼지 진드기 진공 청소기, MJCMY02KR, 화이트 코멧 사선컷팅 테이프 클리너 3단 핸들 + 거치대 + 리필 4개">
       <header class="card-head">
         <div class="ep-badge">EP.03<time datetime="2026-11-19">11.19</time></div>
@@ -794,7 +818,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="02" data-tag="온열"
+    <article class="card" data-ep="02" id="ep02" data-tag="온열"
              data-search="EP.02 02 겨울 책상 온열 3종 손 · 엉덩이 · 발 온열 손 시린 책상, 9만 7천 원으로 끝냈습니다 | 겨울 책상 온열 3종 #shorts HULULU 3단 온열조절 데스크 전기 매트, 그레이, 80×32cm 디누스 탄소 1인용 전기방석 HE-HP01, 그레이, 44×44cm 루니스 히팅패드 파티션 4면(+무릎담요), 라이트 그레이">
       <header class="card-head">
         <div class="ep-badge">EP.02<time datetime="2026-11-18">11.18</time></div>
@@ -837,7 +861,7 @@ footer a{color:var(--brand-ink);font-weight:600}
         </li>
       </ul>
     </article>
-    <article class="card" data-ep="01" data-tag="가습기"
+    <article class="card" data-ep="01" id="ep01" data-tag="가습기"
              data-search="EP.01 01 겨울 가습기 3종 침실 · 책상 · 회사 가습기 목 말라 깨는 방, 6만 원으로 끝냈습니다 | 가습기 3종 갓성비 #shorts 홈플래닛 초음파 가습기 4L, RD210, 화이트 신지모루 오퓨리엠 테이블 미스트 USB 무드등 미니 가습기 600ml, 화이트 홈플래닛 생수병 가습기 GO-2080C, 화이트">
       <header class="card-head">
         <div class="ep-badge">EP.01<time datetime="2026-11-17">11.17</time></div>
@@ -882,13 +906,18 @@ footer a{color:var(--brand-ink);font-weight:600}
     </article>
   </div>
   <div class="empty" id="empty"><b>찾는 상품이 없어요</b>다른 단어로 검색하거나 ‘전체’를 눌러보세요.</div>
+  <a class="xlink xlink-end" href="calc/">
+    <span class="k">계산기</span>
+    <span class="t">연말정산·퇴직금·4대보험·대출이자, 2026 계산기 12선 <b>보기</b></span>
+    <span class="ar" aria-hidden="true">→</span>
+  </a>
 </main>
 
 <footer class="wrap">
   <p class="fbrand">이거사면인생바뀜</p>
   <p>이 페이지는 채널 영상 EP.01~EP.19에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다. 상품 정보·가격·재고는 쿠팡 판매 페이지 기준이며, 시점에 따라 달라질 수 있습니다.</p>
   <p>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-  <p><a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener">유튜브 @lifechange_pick</a> · <a href="https://www.threads.com/@piem92" target="_blank" rel="noopener">스레드 @piem92</a></p>
+  <p><a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener">유튜브 @lifechange_pick</a> · <a href="https://www.threads.com/@piem92" target="_blank" rel="noopener">스레드 @piem92</a> · <a href="calc/">계산기 12선</a></p>
 </footer>
 
 <script>
@@ -931,9 +960,16 @@ footer a{color:var(--brand-ink);font-weight:600}
       apply();
     });
   });
-  // 화수 바로가기: #ep06
+  // 화수 바로가기: #ep06 → 해당 편 카드로 이동
   var h=location.hash.match(/^#ep(\d+)$/);
-  if(h){ q.value='EP.'+h[1]; apply(); }
+  if(h){
+    var el=document.getElementById('ep'+h[1]);
+    if(el){
+      el.scrollIntoView({block:'start'});
+      el.classList.add('flash');
+      setTimeout(function(){el.classList.remove('flash');},1800);
+    }
+  }
 })();
 </script>
 </body>
