@@ -11,10 +11,10 @@ FONT = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf"
 INK = (20, 22, 26)
 INK2 = (86, 91, 102)
 INK3 = (139, 144, 156)
-BLUE = (28, 91, 216)
-BLUE_INK = (21, 70, 168)
-SOFT = (237, 243, 255)
-LINE = (213, 225, 255)
+BLUE = (255, 90, 31)
+BLUE_INK = (217, 69, 15)
+SOFT = (255, 242, 236)
+LINE = (255, 220, 205)
 WHITE = (255, 255, 255)
 
 
@@ -31,12 +31,12 @@ def main():
     img = Image.new("RGB", (W, H), WHITE)
     d = ImageDraw.Draw(img)
 
-    # 배경: 위 흰색 → 아래 옅은 파랑 그라데이션
+    # 배경: 위 흰색 → 아래 옅은 주황 그라데이션
     for y in range(H):
         t = y / H
         r = int(255 - 9 * t)
-        g = int(255 - 6 * t)
-        b = 255
+        g = int(255 - 12 * t)
+        b = int(255 - 26 * t)
         d.line([(0, y), (W, y)], fill=(r, g, b))
 
     # 상단 브랜드
