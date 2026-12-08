@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free US Pay &amp; Tax Calculators 2026 — Overtime and Hourly Pay</title>
-<meta name="description" content="Two free calculators for US pay in 2026: what the no-tax-on-overtime deduction saves you, and what an hourly rate comes to per year, month and week.">
+<title>Free US Pay, Tax and Loan Calculators 2026</title>
+<meta name="description" content="Five free calculators for US money questions in 2026: overtime tax, hourly to salary, reverse sales tax, loan amortization and compound interest. No sign-up.">
 <link rel="canonical" href="https://peem931029-cell.github.io/lifechange-pick/en/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0d1f1a">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free US Pay &amp; Tax Calculators 2026">
-<meta property="og:description" content="Overtime tax savings and hourly-to-salary pay, with the 2026 IRS and DOL figures built in. Free, no sign-up, CSV and print included.">
+<meta property="og:title" content="Free US Pay, Tax and Loan Calculators 2026">
+<meta property="og:description" content="Overtime tax, hourly to salary, reverse sales tax, loan amortization and compound interest, with the 2026 IRS, DOL and PMMS figures built in. Free, no sign-up.">
 <meta property="og:url" content="https://peem931029-cell.github.io/lifechange-pick/en/">
 <meta property="og:site_name" content="Pay &amp; Tax Tools">
 <meta property="og:locale" content="en_US">
@@ -20,11 +20,18 @@
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Free US pay and tax calculators 2026",
+  "name": "Free US pay, tax and loan calculators 2026",
   "url": "https://peem931029-cell.github.io/lifechange-pick/en/",
   "inLanguage": "en-US",
   "isPartOf": { "@type": "WebSite", "name": "Pay & Tax Tools", "url": "https://peem931029-cell.github.io/lifechange-pick/en/" },
-  "dateModified": "2026-12-07"
+  "dateModified": "2026-12-09",
+  "hasPart": [
+    { "@type": "WebApplication", "name": "No Tax on Overtime Calculator 2026", "url": "https://peem931029-cell.github.io/lifechange-pick/en/no-tax-on-overtime-calculator.html", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+    { "@type": "WebApplication", "name": "Hourly to Salary Calculator 2026", "url": "https://peem931029-cell.github.io/lifechange-pick/en/hourly-to-salary-calculator.html", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+    { "@type": "WebApplication", "name": "Reverse Sales Tax Calculator 2026", "url": "https://peem931029-cell.github.io/lifechange-pick/en/reverse-sales-tax-calculator.html", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+    { "@type": "WebApplication", "name": "Amortized Loan Calculator 2026", "url": "https://peem931029-cell.github.io/lifechange-pick/en/amortized-loan-calculator.html", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+    { "@type": "WebApplication", "name": "Compound Interest Calculator 2026", "url": "https://peem931029-cell.github.io/lifechange-pick/en/compound-interest-calculator.html", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } }
+  ]
 }
 </script>
 <style>
@@ -52,12 +59,13 @@ li{margin:0 0 6px}
 .top nav::-webkit-scrollbar{display:none}
 .top nav a{color:var(--muted);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
 .top nav a:hover{background:var(--soft);color:var(--ink)}
+.top nav a[aria-current]{color:var(--ink);background:var(--soft)}
 .hero{background:#0d1f1a;color:#fff;border-radius:18px;padding:30px 24px 26px;margin:22px 0 18px}
 .hero h1{color:#fff;max-width:26ch}
 .hero p{color:#bdd2c9;max-width:56ch;margin:12px 0 0;font-size:16.5px}
 .hero .tag{display:inline-flex;gap:8px;align-items:center;font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--mint);margin:0 0 12px}
-@media (max-width:480px){.brand .bt{display:none}.top nav{font-size:12.5px}.top nav a{padding:7px 8px}.hero{padding:24px 18px 22px}}
 .hero .tag b{background:rgba(127,240,196,.14);border:1px solid rgba(127,240,196,.25);border-radius:999px;padding:4px 9px;letter-spacing:.06em}
+@media (max-width:480px){.brand .bt{display:none}.top nav{font-size:12.5px}.top nav a{padding:7px 8px}.hero{padding:24px 18px 22px}}
 .grid{display:grid;gap:12px}
 @media (min-width:700px){.grid{grid-template-columns:1fr 1fr}}
 a.tool{display:block;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px;text-decoration:none;transition:border-color .15s,box-shadow .15s}
@@ -66,6 +74,8 @@ a.tool .k{font-size:11.5px;font-weight:750;letter-spacing:.08em;text-transform:u
 a.tool b{display:block;font-size:19px;color:var(--ink);margin:7px 0 6px;letter-spacing:-.02em;line-height:1.3}
 a.tool span{display:block;font-size:14px;color:var(--body);line-height:1.55}
 a.tool .meta{display:block;margin-top:12px;font-size:12.5px;color:var(--muted)}
+a.tool.wide{background:linear-gradient(180deg,#fff 0%,#f7fbf9 100%)}
+@media (min-width:700px){a.tool.wide{grid-column:1 / -1}}
 section.block{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin:14px 0}
 .steps{display:grid;gap:10px;margin:12px 0 4px}
 @media (min-width:700px){.steps{grid-template-columns:repeat(3,1fr)}}
@@ -73,7 +83,7 @@ section.block{background:var(--paper);border:1px solid var(--line);border-radius
 .step b{display:block;color:var(--ink);font-size:14px;margin-bottom:3px}
 .step span{font-size:13px;color:var(--muted);line-height:1.5}
 table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 6px}
-th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 thead th{font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);background:#fafbfc;font-weight:700}
 tbody tr:last-child td{border-bottom:0}
 td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -93,6 +103,9 @@ footer.foot p{margin:0 0 6px}
       <a href="index.html" aria-current="page">All calculators</a>
       <a href="hourly-to-salary-calculator.html">Hourly to salary</a>
       <a href="no-tax-on-overtime-calculator.html">Overtime tax</a>
+      <a href="reverse-sales-tax-calculator.html">Reverse sales tax</a>
+      <a href="amortized-loan-calculator.html">Loan payment</a>
+      <a href="compound-interest-calculator.html">Compound interest</a>
     </nav>
   </div>
 </div>
@@ -100,15 +113,15 @@ footer.foot p{margin:0 0 6px}
 <div class="wrap">
   <div class="hero">
     <p class="tag"><b>2026 tax year</b> Free · no sign-up</p>
-    <h1>Free US pay and tax calculators for 2026</h1>
-    <p>Two calculators that answer the questions people actually type into a search bar: what an hourly rate comes to over a year, and how much the new overtime deduction is worth. Built on the 2026 IRS and DOL figures, with the sources listed on every page.</p>
+    <h1>Five free US pay, tax and loan calculators for 2026</h1>
+    <p>Each one answers a question people actually type into a search bar — what overtime is really worth after the new deduction, what an hourly rate comes to over a year, how much of a receipt was tax, what a loan costs every month, and what a balance grows to. Built on the published 2026 IRS, DOL and Freddie Mac figures, with the source named on every page.</p>
   </div>
 
   <div class="grid">
-    <a class="tool" href="no-tax-on-overtime-calculator.html">
+    <a class="tool wide" href="no-tax-on-overtime-calculator.html">
       <span class="k">Overtime · OBBBA §225</span>
       <b>No Tax on Overtime Calculator</b>
-      <span>Enter your rate and overtime hours to see the federal tax saved by the 2025–2028 overtime deduction, after the $12,500 cap and the $150,000 phase-out.</span>
+      <span>Enter your rate and overtime hours to see the federal tax saved by the 2025–2028 overtime deduction, after the $12,500 cap and the $150,000 phase-out. The only part that qualifies is the FLSA half-time premium, which is where most online calculators get it wrong.</span>
       <span class="meta">Hourly rate · OT hours · filing status → savings, deduction, CSV</span>
     </a>
     <a class="tool" href="hourly-to-salary-calculator.html">
@@ -117,51 +130,73 @@ footer.foot p{margin:0 0 6px}
       <span>$25 an hour is $52,000 a year at 40 hours a week. Convert any rate to yearly, monthly, biweekly, weekly and daily pay, with overtime and an after-tax estimate.</span>
       <span class="meta">$15–$50 presets · overtime · take-home → yearly, monthly, CSV</span>
     </a>
+    <a class="tool" href="reverse-sales-tax-calculator.html">
+      <span class="k">Sales tax · receipt reverse</span>
+      <b>Reverse Sales Tax Calculator</b>
+      <span>A $108.25 total at 8.25% is $100.00 of goods and $8.25 of tax. Divide by 1.0825, do not subtract 8.25% — the page shows the error that subtraction makes at your rate.</span>
+      <span class="meta">Total · combined rate · split → pre-tax, tax, rate grid, CSV</span>
+    </a>
+    <a class="tool" href="amortized-loan-calculator.html">
+      <span class="k">Loan · amortization</span>
+      <b>Amortized Loan Calculator</b>
+      <span>$300,000 at 7.21% over 30 years is $2,038.40 a month and $433,822.52 of interest. Full schedule, year-by-year rollup and what an extra payment saves.</span>
+      <span class="meta">Amount · rate · term · extra → payment, schedule, payoff date, CSV</span>
+    </a>
+    <a class="tool" href="compound-interest-calculator.html">
+      <span class="k">Savings · compounding and APY</span>
+      <b>Compound Interest Calculator</b>
+      <span>$10,000 at 7% for 10 years compounded monthly is $20,096.61, an APY of 7.229%. Add $200 a month and it reaches $54,713.58. Year-by-year table and a frequency comparison.</span>
+      <span class="meta">Principal · rate · years · frequency → balance, APY, CSV</span>
+    </a>
   </div>
 
   <section class="block">
     <h2>How the numbers are put together</h2>
     <div class="steps">
-      <div class="step"><b>Published figures first</b><span>2026 brackets and standard deduction come from Rev. Proc. 2025-32. Overtime rules come from IRS FS-2026-13 and the 2026 Schedule 1-A.</span></div>
-      <div class="step"><b>The order of the steps matters</b><span>The overtime cap is applied before the income phase-out, and the phase-out rounds down to whole $1,000s, exactly as the schedule does it.</span></div>
-      <div class="step"><b>Nothing hidden</b><span>Each calculator shows the formula it ran, the date the rules were checked, and a CSV of every number on the page.</span></div>
+      <div class="step"><b>Published figures first</b><span>2026 brackets and standard deduction come from Rev. Proc. 2025-32, overtime rules from IRS FS-2026-13, mortgage rates from Freddie Mac PMMS, sales tax from the Tax Foundation.</span></div>
+      <div class="step"><b>The order of the steps matters</b><span>The overtime cap is applied before the income phase-out, and the phase-out rounds down to whole $1,000s. Tax on a receipt is removed by dividing, not subtracting. Both are done the way the schedule does them.</span></div>
+      <div class="step"><b>Nothing hidden</b><span>Every calculator shows the formula it ran, the date the rules were checked, and a CSV of every number on the page. No account, no tracking script, nothing sent anywhere.</span></div>
     </div>
-    <p class="note" style="font-size:12.5px;color:#69727e;margin-top:12px;">Both tools run entirely in your browser. Inputs are not sent anywhere, and there are no tracking scripts on this page.</p>
+    <p class="note" style="font-size:12.5px;color:#69727e;margin-top:12px;">All five tools run entirely in your browser. Inputs are not sent anywhere, and there are no third-party scripts on these pages.</p>
   </section>
 
   <section class="block">
-    <h2>What the two calculators cover</h2>
+    <h2>Which one do I need?</h2>
     <table>
-      <thead><tr><th scope="col">Question</th><th scope="col">Calculator</th></tr></thead>
+      <thead><tr><th scope="col">The question you have</th><th scope="col">Calculator</th></tr></thead>
       <tbody>
         <tr><td>How much is $25 an hour per year?</td><td><a href="hourly-to-salary-calculator.html">Hourly to salary</a></td></tr>
         <tr><td>What does a $1 raise add over a year?</td><td><a href="hourly-to-salary-calculator.html">Hourly to salary</a>, rate table</td></tr>
         <tr><td>Is overtime tax-free in 2026?</td><td><a href="no-tax-on-overtime-calculator.html">No tax on overtime</a></td></tr>
-        <tr><td>How much of my overtime can I deduct?</td><td><a href="no-tax-on-overtime-calculator.html">No tax on overtime</a>, deduction line</td></tr>
         <tr><td>When does the overtime deduction phase out?</td><td><a href="no-tax-on-overtime-calculator.html">No tax on overtime</a>, phase-out table</td></tr>
-        <tr><td>What is $52,000 a year per month?</td><td><a href="hourly-to-salary-calculator.html">Hourly to salary</a>, pay periods</td></tr>
+        <tr><td>How much of this receipt was tax?</td><td><a href="reverse-sales-tax-calculator.html">Reverse sales tax</a></td></tr>
+        <tr><td>What is 8.25% sales tax backwards?</td><td><a href="reverse-sales-tax-calculator.html">Reverse sales tax</a>, rate grid</td></tr>
+        <tr><td>What is the payment on a $300,000 mortgage?</td><td><a href="amortized-loan-calculator.html">Amortized loan</a></td></tr>
+        <tr><td>How much interest do I save paying extra?</td><td><a href="amortized-loan-calculator.html">Amortized loan</a>, extra payment comparison</td></tr>
+        <tr><td>What will my savings be worth in 10 years?</td><td><a href="compound-interest-calculator.html">Compound interest</a></td></tr>
+        <tr><td>What is the difference between APY and the rate?</td><td><a href="compound-interest-calculator.html">Compound interest</a>, frequency table</td></tr>
       </tbody>
     </table>
   </section>
 
   <section class="block">
     <h2>In build</h2>
-    <p class="soon"><b>Amortized loan calculator</b><em>Next</em><br>Monthly payment, total interest and a printable amortization schedule at the 2026 mortgage and auto rates.</p>
-    <p class="soon"><b>Reverse sales tax calculator</b><em>Next</em><br>Back out the tax from a receipt total using state and local combined rates.</p>
-    <p class="soon"><b>Compound interest calculator</b><em>Planned</em><br>Monthly contributions, APY versus nominal rate, and a year-by-year table.</p>
+    <p class="soon"><b>Early payoff calculator</b><em>Next</em><br>A dedicated page that puts extra monthly payments, biweekly plans and a one-time lump sum on one screen and ranks them by interest saved.</p>
+    <p class="soon"><b>Per diem and mileage calculator 2026</b><em>Planned</em><br>GSA per diem and IRS standard mileage, refreshed from the public data files so the rates are never a year stale.</p>
+    <p class="soon"><b>APY to interest rate converter</b><em>Planned</em><br>Go from an advertised APY back to the nominal rate that produces it — the reverse of the mistake the compound page is built to catch.</p>
     <p style="font-size:13px;color:#69727e;margin-top:10px;">Pages appear here as they ship. Nothing is linked until it works.</p>
   </section>
 
   <section class="block">
     <h2>Using the CSV and the print report</h2>
-    <p>Every calculator writes a CSV of the inputs, the results and the comparison tables. It opens in Excel, Numbers or Google Sheets without importing steps, so you can keep a record of a job offer, a raise or an overtime month next to your own budget.</p>
+    <p>Every calculator writes a CSV of the inputs, the results and the comparison tables. It opens in Excel, Numbers or Google Sheets without importing steps, so you can keep a record of a job offer, a raise, an expense report or a loan quote next to your own budget. The loan calculator writes all 360 schedule lines, not a summary.</p>
     <p>The print button builds a one-page summary and hands it to your browser's print dialog, where “Save as PDF” works the same way. It is meant for a folder, a loan application or a conversation with payroll, not for a screenshot.</p>
   </section>
 
   <section class="block">
     <h2>Who runs this</h2>
     <p>An independent team building small, single-purpose money tools for US workers. The calculators are free and carry no ads that sit between you and the answer. Corrections are welcome; every page names the publication it was checked against and the date.</p>
-    <p style="font-size:13px;color:#69727e;">Rules checked December 7, 2026. Tax law changes; if a figure here disagrees with the IRS, the IRS wins.</p>
+    <p style="font-size:13px;color:#69727e;">Rules checked December 9, 2026. Tax law changes; if a figure here disagrees with the IRS, the IRS wins.</p>
   </section>
 
   <div class="disclaim">Nothing on this site is tax, legal or financial advice. The calculators produce estimates from the inputs you give them. Confirm your own figures with your payroll department, a tax professional, or the IRS before acting on them.</div>
@@ -169,8 +204,8 @@ footer.foot p{margin:0 0 6px}
 
 <footer class="foot">
   <div class="wrap">
-    <p><strong>Pay &amp; Tax Tools</strong> — free calculators for US paychecks, overtime and hourly pay.</p>
-    <p>Last updated December 7, 2026.</p>
+    <p><strong>Pay &amp; Tax Tools</strong> — free calculators for US paychecks, overtime, sales tax, loans and savings.</p>
+    <p>Last updated December 9, 2026.</p>
   </div>
 </footer>
 </body>

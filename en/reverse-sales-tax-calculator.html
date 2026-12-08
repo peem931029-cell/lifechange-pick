@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reverse Sales Tax Calculator 2026: Total to Pre-Tax Price</title>
+<meta name="description" content="A $108.25 receipt at 8.25% is $100.00 of goods and $8.25 of tax. Back the sales tax out of any total by dividing, not subtracting, with 2026 combined rates and a CSV export.">
+<link rel="canonical" href="https://peem931029-cell.github.io/lifechange-pick/en/reverse-sales-tax-calculator.html">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="theme-color" content="#0d1f1a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reverse Sales Tax Calculator 2026: Total to Pre-Tax Price">
+<meta property="og:description" content="A $108.25 receipt at 8.25% is $100.00 of goods and $8.25 of tax. Back the sales tax out of any total by dividing, not subtracting, with 2026 combined rates and a CSV export.">
+<meta property="og:url" content="https://peem931029-cell.github.io/lifechange-pick/en/reverse-sales-tax-calculator.html">
+<meta property="og:site_name" content="Pay &amp; Tax Tools">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1f1a'/%3E%3Ctext x='32' y='44' font-size='26' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%237ff0c4' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Reverse Sales Tax Calculator 2026",
+  "url": "https://peem931029-cell.github.io/lifechange-pick/en/reverse-sales-tax-calculator.html",
+  "description": "Back the sales tax out of a receipt total at any combined state and local rate, with a per-person split and a rate grid.",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Sales tax calculator",
+  "operatingSystem": "Any (runs in a web browser)",
+  "browserRequirements": "JavaScript enabled",
+  "isAccessibleForFree": true,
+  "inLanguage": "en-US",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pay & Tax Tools"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://peem931029-cell.github.io/lifechange-pick/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Reverse Sales Tax Calculator 2026"
+    }
+  ]
+}
+</script>
+<style>
+
+:root{
+  --ink:#15181e;--body:#3d4550;--muted:#69727e;--line:#e3e6ea;--soft:#f4f5f7;--paper:#fff;--page:#f5f6f7;
+  --acc:#11604b;--acc-soft:#e9f5f0;--mint:#7ff0c4;--warm:#b3540a;--warm-soft:#fff5e9;--bad:#a2211a;--bad-soft:#fdf0ee;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--body);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em;line-height:1.24}
+h1{font-size:clamp(26px,4.8vw,35px);font-weight:800}
+h2{font-size:clamp(20px,3.2vw,23px);font-weight:750;margin:0 0 10px}
+h3{font-size:17px;font-weight:700;margin:22px 0 6px}
+p{margin:0 0 12px}
+a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+ul,ol{margin:0 0 14px;padding-left:22px}
+li{margin:0 0 6px}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:14px;height:56px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:-.02em;font-size:15px;flex:0 0 auto}
+.brand i{width:26px;height:26px;border-radius:8px;background:#0d1f1a;color:var(--mint);display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.02em}
+.top nav{margin-left:auto;display:flex;gap:4px;font-size:13.5px;font-weight:650;overflow-x:auto;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{color:var(--muted);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+.top nav a[aria-current]{color:var(--ink);background:var(--soft)}
+@media (max-width:480px){.brand .bt{display:none}.top nav{font-size:12.5px}.top nav a{padding:7px 8px}}
+.crumb{font-size:12.5px;color:var(--muted);padding:16px 0 0}
+.crumb a{color:var(--muted);text-decoration:none}
+.crumb a:hover{color:var(--acc)}
+.crumb span{margin:0 6px;color:#b6bcc5}
+header.head{padding:8px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--acc);margin:14px 0 10px}
+.kicker b{background:var(--acc-soft);border-radius:999px;padding:4px 9px;font-weight:750;letter-spacing:.06em}
+.lede{font-size:16.5px;max-width:64ch;margin:12px 0 0;color:var(--body)}
+.stamp{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:12px}
+.stamp span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:5px;height:5px;border-radius:50%;background:#9aa3ae;display:inline-block}
+.tool{display:grid;gap:16px;margin:6px 0 8px}
+@media (min-width:780px){.tool{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:start}.panel{position:sticky;top:16px}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:400px){.form-grid{grid-template-columns:1fr}}
+.field{display:block}
+.field span{display:block;font-size:13px;font-weight:650;color:#2c3440;margin-bottom:5px}
+.field em{font-style:normal;font-weight:450;color:var(--muted);font-size:11.5px;display:block;margin-top:1px}
+.field input,.field select{width:100%;padding:11px 12px;border:1px solid #d6dae1;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:16px;line-height:1.3;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 49%,#69727e 50%),linear-gradient(-45deg,transparent 49%,#69727e 50%);background-size:6px 6px,6px 6px;background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-repeat:no-repeat;padding-right:34px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(17,96,75,.14)}
+.unit{position:relative}
+.unit b{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:12.5px;font-weight:600;color:var(--muted);pointer-events:none}
+.unit input{padding-right:30px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.chips button{appearance:none;border:1px solid #d6dae1;background:#fff;color:#3d4550;border-radius:999px;font:inherit;font-size:12.5px;font-weight:650;padding:5px 11px;cursor:pointer}
+.chips button:hover{border-color:var(--acc);color:var(--acc)}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.adv{border-top:1px dashed var(--line);margin-top:14px;padding-top:12px}
+.adv summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--acc);list-style:none}
+.adv summary::-webkit-details-marker{display:none}
+.adv summary:before{content:"+ ";font-weight:800}
+.adv[open] summary:before{content:"– "}
+.adv .form-grid{margin-top:12px}
+.hint{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{appearance:none;border:1px solid transparent;border-radius:10px;font:inherit;font-size:14px;font-weight:700;padding:11px 15px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.btn-primary{background:var(--acc);color:#fff}
+.btn-primary:hover{background:#0d4d3c}
+.btn-ghost{background:#fff;border-color:#d6dae1;color:var(--ink)}
+.btn-ghost:hover{border-color:#b9c0ca;background:#fafbfc}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:15px;height:15px;flex:0 0 auto}
+.out{background:#0d1f1a;color:#fff;border-radius:var(--r);padding:20px 18px 16px;border:1px solid #0d1f1a}
+.out .cap{font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:#96b3a8;margin:0 0 2px;font-weight:650}
+.out .big{font-size:clamp(36px,7.6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.06;margin:2px 0 4px;color:var(--mint);font-variant-numeric:tabular-nums}
+.out .sub{font-size:13.5px;color:#b9cec5;margin:0}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.kpi{background:rgba(255,255,255,.07);border-radius:10px;padding:9px 11px}
+.kpi span{display:block;font-size:11px;color:#9db8ae;letter-spacing:.02em}
+.kpi b{display:block;font-size:15px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums;color:#fff}
+.take{margin-top:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:10px;font-size:13px;color:#c8dbd4}
+.take b{color:#fff;font-variant-numeric:tabular-nums}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+section.block{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin:14px 0}
+section.block h2{margin-top:0}
+.tbl-wrap{overflow-x:auto;margin:12px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--muted);padding:0 0 7px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);background:#fafbfc;border-bottom:1px solid #dde1e6;font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.total td{font-weight:750;color:var(--ink);background:#fafbfc}
+tr.hl td{background:var(--acc-soft);font-weight:700}
+tr.soft td{color:var(--muted)}
+.factor div{font-size:13.5px;padding:7px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.factor div:first-child{border-top:0}
+.factor div b{color:var(--ink)}
+details.qa{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 8px;background:#fff}
+details.qa summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:15px;list-style:none}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary:before{content:"Q ";color:var(--acc);font-weight:800}
+details.qa p{margin:8px 0 0;font-size:14.5px}
+.links{display:grid;gap:8px;margin:12px 0 0}
+@media (min-width:620px){.links{grid-template-columns:1fr 1fr}}
+a.link{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;background:#fff;transition:border-color .15s,background .15s}
+a.link:hover{border-color:var(--acc);background:var(--acc-soft)}
+a.link b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:2px}
+a.link span{display:block;font-size:12.5px;color:var(--muted);line-height:1.45}
+.src{font-size:12.5px;color:var(--muted);line-height:1.65}
+.src li{margin-bottom:4px}
+.src a{color:var(--muted)}
+footer.foot{border-top:1px solid var(--line);background:var(--paper);margin-top:26px;padding:22px 0 34px;font-size:12.5px;color:var(--muted)}
+footer.foot p{margin:0 0 6px}
+.disclaim{background:#fbfbfc;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:12.5px;color:#5c6570;margin:12px 0 0}
+#print-report{display:none}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .top,.wrap,footer.foot,.noprint{display:none!important}
+  #print-report{display:block;width:100%;padding:0;color:#000}
+  #print-report h1{font-size:18pt;margin:0 0 2pt}
+  #print-report h2{font-size:12pt;margin:12pt 0 4pt;border-bottom:1px solid #999;padding-bottom:2pt}
+  #print-report table{width:100%;border-collapse:collapse;font-size:9.5pt}
+  #print-report th,#print-report td{border-bottom:1px solid #ccc;padding:3pt 4pt;text-align:left}
+  #print-report td.num{text-align:right}
+  #print-report .pr-sub{font-size:9pt;color:#444;margin:0 0 8pt}
+  #print-report .pr-note{font-size:8.5pt;color:#444;margin-top:10pt;line-height:1.5}
+  .noprint{display:none!important}
+}
+.grid2{display:grid;gap:8px;margin-top:12px}
+@media (min-width:560px){.grid2{grid-template-columns:1fr 1fr}}
+.tbl-scroll{max-height:380px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin:12px 0 6px}
+.tbl-scroll table{margin:0}
+.tbl-scroll thead th{position:sticky;top:0;z-index:2}
+.warn{background:var(--bad-soft);border:1px solid #f0c9c4;color:var(--bad);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.5;margin:10px 0 0}
+.warn:empty{display:none}
+.pill{display:inline-block;font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);background:var(--acc-soft);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.flag{font-size:12px;color:var(--warm);font-weight:650}
+.mono{font-variant-numeric:tabular-nums}
+.mini{font-size:12px;color:var(--muted);margin:6px 0 0}
+.chips{row-gap:6px}
+.chips .lab{font-size:12px;font-weight:700;color:var(--muted);margin-right:2px;align-self:center}
+.out .big.sm{font-size:clamp(30px,6.6vw,38px)}
+</style>
+</head>
+<body>
+<div class="top noprint">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><i>P$</i><span class="bt">Pay &amp; Tax Tools</span></a>
+    <nav aria-label="Site">
+      <a href="index.html">All calculators</a>
+      <a href="hourly-to-salary-calculator.html">Hourly to salary</a>
+      <a href="no-tax-on-overtime-calculator.html">Overtime tax</a>
+      <a href="reverse-sales-tax-calculator.html" aria-current="page">Reverse sales tax</a>
+      <a href="amortized-loan-calculator.html">Loan payment</a>
+      <a href="compound-interest-calculator.html">Compound interest</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="crumb noprint"><a href="index.html">Home</a><span>/</span>Reverse sales tax</div>
+  <header class="head">
+    <div class="kicker noprint"><b>2026 sales tax</b> Receipt reverse calculation</div>
+    <h1>Reverse Sales Tax Calculator 2026: Back the Tax Out of a Total</h1>
+    <p class="lede">A total of <strong>$108.25</strong> at 8.25% is <strong>$100.00 of goods and $8.25 of tax</strong>. The tax is not 8.25% of the total — it is 8.25% of the price before tax, which is why you divide by 1.0825 instead of subtracting 8.25%. Enter any receipt total below and the pre-tax amount, the tax and the per-person split follow.</p>
+    <div class="stamp">
+      <span><i class="dot"></i>Updated December 9, 2026</span>
+      <span><i class="dot"></i>Pre-tax = total ÷ (1 + rate)</span>
+      <span><i class="dot"></i>Combined state and local rates</span>
+    </div>
+  </header>
+
+  <div class="tool">
+    <form class="card noprint" id="rst-form">
+      <div class="form-grid">
+        <label class="field"><span>Receipt amount</span>
+          <div class="unit"><input id="rst-amount" type="number" inputmode="decimal" min="0" max="1000000" step="0.01" value="108.25"><b>$</b></div>
+        </label>
+        <label class="field"><span>Sales tax rate <em>State + local combined</em></span>
+          <div class="unit"><input id="rst-rate" type="number" inputmode="decimal" min="0" max="30" step="0.001" value="8.25"><b>%</b></div>
+        </label>
+        <label class="field"><span>What the amount is</span>
+          <select id="rst-mode">
+            <option value="included" selected>Tax included — reverse the tax</option>
+            <option value="added">Before tax — add the tax on</option>
+          </select>
+        </label>
+        <label class="field"><span>Split between <em>Expense report, group bill</em></span>
+          <div class="unit"><input id="rst-split" type="number" inputmode="numeric" min="1" max="50" step="1" value="1"><b>people</b></div>
+        </label>
+      </div>
+      <div class="chips" id="rst-chips" aria-label="Common 2026 combined rates">
+        <span class="lab">Rates:</span>
+        <button type="button" id="rst-p-avg" data-rate="7.53">US avg 7.53%</button>
+        <button type="button" id="rst-p-tx" data-rate="8.25" aria-pressed="true">Texas 8.25%</button>
+        <button type="button" id="rst-p-nyc" data-rate="8.875">NYC 8.875%</button>
+        <button type="button" id="rst-p-chi" data-rate="10.25">Chicago 10.25%</button>
+        <button type="button" id="rst-p-ca" data-rate="7.25">California 7.25%</button>
+        <button type="button" id="rst-p-fl" data-rate="6">Florida 6.00%</button>
+        <button type="button" id="rst-p-zero" data-rate="0">No tax 0%</button>
+      </div>
+      <p class="hint">A combined rate is the state rate plus any county, city or special-district rate that applies where the purchase was taxed. Two addresses in the same state can differ by a full point or more.</p>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="rst-print"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5V2h8v3M4 11H2V6h12v5h-2M4 9h8v5H4z"/></svg>Print / save PDF</button>
+        <button class="btn btn-ghost" type="button" id="rst-csv"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v8m0 0L5 7m3 3l3-3M3 13h10"/></svg>Download CSV</button>
+        <button class="btn btn-ghost" type="button" id="rst-reset">Reset to $108.25</button>
+      </div>
+    </form>
+
+    <div class="panel">
+      <div class="out" aria-live="polite">
+        <p class="cap" id="rst-cap">Price before tax</p>
+        <p class="big" id="rst-big">$0.00</p>
+        <p class="sub" id="rst-sub">—</p>
+        <div class="kpis">
+          <div class="kpi"><span>Sales tax</span><b id="rst-tax">$0.00</b></div>
+          <div class="kpi"><span>Total paid</span><b id="rst-total">$0.00</b></div>
+          <div class="kpi"><span>Tax share of total</span><b id="rst-share">0%</b></div>
+          <div class="kpi"><span>Rate used</span><b id="rst-used">0%</b></div>
+        </div>
+        <p class="take" id="rst-take">—</p>
+      </div>
+      <p class="note">Cents are rounded half-up for display. The calculation itself keeps full precision.</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>The same receipt at every common rate</h2>
+    <p>If you have the total but not the rate, this table shows what the pre-tax price would be across the rates US shoppers meet most often. The row for the rate you entered is highlighted.</p>
+    <div class="tbl-wrap">
+      <table>
+        <caption id="rst-grid-cap">A $108.25 total, reversed at each rate</caption>
+        <thead><tr><th scope="col">Rate</th><th scope="col" class="num">Pre-tax</th><th scope="col" class="num">Tax</th><th scope="col" class="num">Tax as % of total</th></tr></thead>
+        <tbody id="rst-grid"></tbody>
+      </table>
+    </div>
+    <p class="note">Tax as a share of the total is always smaller than the rate: at 8.25% the tax is 7.62% of the total, not 8.25%.</p>
+  </section>
+
+  <section class="block">
+    <h2>2026 combined rates worth knowing</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Where</th><th scope="col" class="num">Combined</th><th scope="col">State + local</th><th scope="col">What it covers</th></tr></thead>
+        <tbody>
+          <tr><td>United States, weighted average</td><td class="num">7.53%</td><td>varies</td><td>Average of every state and local rate in force</td></tr>
+          <tr><td>New York City, NY</td><td class="num">8.875%</td><td>4.00% + 4.875%</td><td>State 4.00%, city 4.50%, MCTD 0.375%</td></tr>
+          <tr><td>Chicago, IL</td><td class="num">10.25%</td><td>6.25% + 4.00%</td><td>State 6.25%, county and city home-rule taxes on top</td></tr>
+          <tr><td>Houston and most Texas cities</td><td class="num">8.25%</td><td>6.25% + 2.00%</td><td>2.00% is the Texas local cap</td></tr>
+          <tr><td>California, statewide base</td><td class="num">7.25%</td><td>7.25% + 0%</td><td>District taxes add 0.10%–1.00% on top</td></tr>
+          <tr><td>Florida, state rate</td><td class="num">6.00%</td><td>6.00% + 0–1.50%</td><td>County discretionary surtax where adopted</td></tr>
+          <tr><td>Louisiana, average combined</td><td class="num">10.13%</td><td>5.00% + local</td><td>Highest average combined rate in the country</td></tr>
+          <tr><td>Alaska, Delaware, Montana, New Hampshire, Oregon</td><td class="num">0%</td><td>no state tax</td><td>Local sales taxes still exist in parts of Alaska</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Figures are the 2026 published rates: Tax Foundation, <em>State and Local Sales Tax Rates</em>; state revenue departments for the statutory components. A city not listed here may still add its own tax, so the rate printed on your receipt is the one to use.</p>
+  </section>
+
+  <section class="block">
+    <h2>Why you divide and do not subtract</h2>
+    <p>Sales tax is charged on the price before tax. If the pre-tax price is <em>P</em> and the rate is <em>r</em>, the total is <em>P</em> × (1 + <em>r</em>). To go backwards you undo that multiplication, which is a division:</p>
+    <div class="factor" id="rst-formula"></div>
+    <p>Subtracting the rate from the total looks right and is always slightly wrong. It takes the rate off the wrong base — the total, which already contains the tax — so it overstates the tax and understates the price you actually paid for the goods.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Method</th><th scope="col" class="num">Pre-tax</th><th scope="col" class="num">Tax</th><th scope="col">Error</th></tr></thead>
+        <tbody id="rst-compare"></tbody>
+      </table>
+    </div>
+    <p class="note">The error grows with the rate. At 8.25% it is 68 cents on a $108.25 receipt; at 10.25% it is about a dollar on the same total, which is enough to matter when you are filing a reimbursement with a per-line limit.</p>
+  </section>
+
+  <section class="block">
+    <h2>Questions people actually ask</h2>
+    <details class="qa"><summary>How do I calculate sales tax backwards from a total?</summary><p>Divide the total by 1 plus the rate as a decimal. At 8.25%, 1 + 0.0825 = 1.0825, so $108.25 ÷ 1.0825 = $100.00. The tax is what is left: $108.25 − $100.00 = $8.25. If you only need the tax and not the price, multiply the total by rate ÷ (100 + rate), which is the same answer in one step.</p></details>
+    <details class="qa"><summary>Why is the tax not just 8.25% of the total?</summary><p>Because 8.25% was charged on the price before tax, and the total is that price plus the tax. The tax is 8.25% of the pre-tax amount, which works out to 7.62% of the total. Taking 8.25% of the total charges the tax on the tax.</p></details>
+    <details class="qa"><summary>Can I use this for VAT or GST?</summary><p>Yes — the arithmetic is identical, because VAT is also charged on the price before tax. At 20% UK VAT the divisor is 1.2, and a £120 total is £100.00 plus £20.00 of VAT. A shortcut for 20% VAT is to divide by 6 to get the VAT: £120 ÷ 6 = £20. With a 5% GST the divisor is 1.05. Change the rate field and read the pre-tax line.</p></details>
+    <details class="qa"><summary>How do I split a taxed bill between people?</summary><p>Set the split count and the calculator divides the pre-tax amount, the tax and the total by that number. Splitting the total is usually fair for a shared meal; splitting the pre-tax amount and then adding each person's own tax matters when one person ordered something taxed differently, such as a hot prepared food item next to packaged groceries.</p></details>
+    <details class="qa"><summary>What rate should I use if I do not know it?</summary><p>Use the rate printed on the receipt if there is one. If not, the ZIP code where you bought the item decides it — state rate plus that locality's rate. The US weighted average of 7.53% is a reasonable placeholder for a rough estimate, but it can be a full point off in either direction, so do not use it for a tax filing or an audit response.</p></details>
+    <details class="qa"><summary>Which purchases usually have no sales tax?</summary><p>It varies by state, but the common exemptions are unprepared groceries, prescription drugs, and most services. Clothing is exempt in some states and taxed in others. The receipt total you are reversing already reflects whatever was charged, so the calculator does not need to know the exemptions — only the rate.</p></details>
+  </section>
+
+  <section class="block">
+    <h2>How this calculator is built</h2>
+    <div class="factor" id="rst-method"></div>
+    <p class="note">Inputs are clamped to $0–$1,000,000 and 0%–30%. Rounding is to the cent, half-up, on display only. Not modeled: per-item rounding rules that some states apply to each line of a receipt rather than to the total, mixed-rate receipts, and use tax owed on out-of-state purchases.</p>
+  </section>
+
+  <section class="block noprint">
+    <h2>Related</h2>
+    <div class="links">
+      <a class="link" href="hourly-to-salary-calculator.html"><b>Hourly to salary calculator</b><span>What a wage comes to per year, month and week, with overtime.</span></a>
+      <a class="link" href="amortized-loan-calculator.html"><b>Amortized loan calculator</b><span>Monthly payment, total interest and a printable schedule.</span></a>
+      <a class="link" href="compound-interest-calculator.html"><b>Compound interest calculator</b><span>Balance, interest and APY with monthly contributions.</span></a>
+      <a class="link" href="index.html"><b>All calculators</b><span>The full list of free 2026 pay and tax tools on this site.</span></a>
+    </div>
+    <h3>Sources</h3>
+    <ul class="src">
+      <li>Tax Foundation, <em>State and Local Sales Tax Rates, 2026</em> — weighted average combined rate and the state-by-state table behind the presets.</li>
+      <li><a href="https://www.tax.ny.gov/" rel="noopener">New York State Department of Taxation and Finance</a> and NYC Department of Finance — 4.00% state, 4.50% city, 0.375% MCTD.</li>
+      <li><a href="https://comptroller.texas.gov/taxes/sales/" rel="noopener">Texas Comptroller of Public Accounts</a> — 6.25% state rate and the 2.00% local cap.</li>
+      <li><a href="https://www.cdtfa.ca.gov/taxes-and-fees/rates.aspx" rel="noopener">California Department of Tax and Fee Administration</a> — 7.25% statewide base and district taxes.</li>
+      <li><a href="https://www.gov.uk/vat-rates" rel="noopener">HMRC VAT rates</a> — 20% standard rate and the divide-by-6 shortcut.</li>
+    </ul>
+  </section>
+
+  <div class="disclaim">Estimates only, not tax advice. Sales tax rules, local rates and exemptions differ by state and change without notice. Use the rate printed on the receipt for anything you file, and confirm with your state revenue department.</div>
+</div>
+
+
+<footer class="foot noprint">
+  <div class="wrap">
+    <p><strong>Pay &amp; Tax Tools</strong> — free calculators for US paychecks, overtime, sales tax and loans. No sign-up, no tracking scripts.</p>
+    <p>Page updated December 9, 2026.</p>
+  </div>
+</footer>
+
+<div id="print-report"></div>
+
+<script>
+(function () {
+  "use strict";
+  /*==CALC-CORE==*/
+  var Calc = (function () {
+    var MAX_RATE = 30;
+    var MAX_AMOUNT = 1000000;
+    var MAX_SPLIT = 50;
+    var GRID = [4, 4.5, 5, 5.5, 6, 6.5, 7, 7.25, 7.5, 8, 8.25, 8.5, 8.875, 9, 9.5, 10, 10.25, 11];
+    var PRESETS = [
+      { rate: 7.53, key: "avg", label: "US average 7.53%" },
+      { rate: 8.25, key: "tx", label: "Texas 8.25%" },
+      { rate: 8.875, key: "nyc", label: "NYC 8.875%" },
+      { rate: 10.25, key: "chi", label: "Chicago 10.25%" },
+      { rate: 7.25, key: "ca", label: "California 7.25%" },
+      { rate: 6, key: "fl", label: "Florida 6.00%" }
+    ];
+
+    function clamp(v, lo, hi) {
+      var n = typeof v === "number" ? v : parseFloat(v);
+      if (isNaN(n) || !isFinite(n)) return lo;
+      return n < lo ? lo : (n > hi ? hi : n);
+    }
+    function round2(n) {
+      return Math.round((n + Number.EPSILON) * 100) / 100;
+    }
+    function reverse(total, ratePct) {
+      var t = clamp(total, 0, MAX_AMOUNT);
+      var r = clamp(ratePct, 0, MAX_RATE) / 100;
+      var preTax = t / (1 + r);
+      return { preTax: preTax, tax: t - preTax, total: t, ratePct: clamp(ratePct, 0, MAX_RATE) };
+    }
+    function forward(price, ratePct) {
+      var p = clamp(price, 0, MAX_AMOUNT);
+      var r = clamp(ratePct, 0, MAX_RATE) / 100;
+      var tax = p * r;
+      return { preTax: p, tax: tax, total: p + tax, ratePct: clamp(ratePct, 0, MAX_RATE) };
+    }
+    function grid(total) {
+      var rows = [];
+      for (var i = 0; i < GRID.length; i++) {
+        var g = reverse(total, GRID[i]);
+        rows.push({ ratePct: GRID[i], preTax: g.preTax, tax: g.tax, share: g.total > 0 ? g.tax / g.total : 0 });
+      }
+      return rows;
+    }
+    function compute(o) {
+      o = o || {};
+      var amount = clamp(o.amount, 0, MAX_AMOUNT);
+      var ratePct = clamp(o.ratePct, 0, MAX_RATE);
+      var split = Math.round(clamp(o.split, 1, MAX_SPLIT));
+      var mode = o.mode === "added" ? "added" : "included";
+      var res = mode === "added" ? forward(amount, ratePct) : reverse(amount, ratePct);
+      var taxShare = res.total > 0 ? res.tax / res.total : 0;
+      var naive = {
+        preTax: res.total * (1 - ratePct / 100),
+        tax: res.total * (ratePct / 100)
+      };
+      return {
+        amount: amount,
+        ratePct: ratePct,
+        split: split,
+        mode: mode,
+        preTax: res.preTax,
+        tax: res.tax,
+        total: res.total,
+        taxShare: taxShare,
+        shareTotal: res.total / split,
+        sharePreTax: res.preTax / split,
+        shareTax: res.tax / split,
+        naivePreTax: naive.preTax,
+        naiveTax: naive.tax,
+        naiveDiff: Math.abs(naive.preTax - res.preTax),
+        exactDivision: ratePct > 0 && (100 / (100 + ratePct)) * 100,
+        gridRows: grid(res.total),
+        taxOnHundred: ratePct > 0 ? 100 - 100 / (1 + ratePct / 100) : 0
+      };
+    }
+    return {
+      compute: compute, reverse: reverse, forward: forward, grid: grid,
+      clamp: clamp, round2: round2, MAX_RATE: MAX_RATE, MAX_AMOUNT: MAX_AMOUNT,
+      MAX_SPLIT: MAX_SPLIT, PRESETS: PRESETS, GRID: GRID
+    };
+  })();
+  /*==CALC-CORE-END*/
+
+  if (typeof module !== "undefined" && module.exports) { module.exports = Calc; return; }
+  if (typeof document === "undefined") { return; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { result: null };
+
+  function money2(n) {
+    var v = Math.round(n * 100) / 100;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    return (v < 0 ? "-$" : "$") + parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "." + parts[1];
+  }
+  function money(n) {
+    var v = Math.round(n);
+    return (v < 0 ? "-$" : "$") + String(Math.abs(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  function pct(n, digits) {
+    return (Math.round(n * Math.pow(10, digits)) / Math.pow(10, digits)).toFixed(digits) + "%";
+  }
+  function readNum(id) {
+    var el = $(id);
+    var v = el ? parseFloat(el.value) : 0;
+    return isNaN(v) ? 0 : v;
+  }
+  function readInputs() {
+    return {
+      amount: readNum("rst-amount"),
+      ratePct: readNum("rst-rate"),
+      split: readNum("rst-split"),
+      mode: $("rst-mode").value
+    };
+  }
+
+  function syncChips(ratePct) {
+    for (var i = 0; i < Calc.PRESETS.length; i++) {
+      var p = Calc.PRESETS[i];
+      var b = $("rst-p-" + p.key);
+      if (!b) continue;
+      b.setAttribute("aria-pressed", p.rate === ratePct ? "true" : "false");
+    }
+    var z = $("rst-p-zero");
+    if (z) z.setAttribute("aria-pressed", ratePct === 0 ? "true" : "false");
+  }
+
+  function render() {
+    var r = Calc.compute(readInputs());
+    state.result = r;
+
+    var reversing = r.mode === "included";
+    $("rst-cap").textContent = reversing ? "Price before tax" : "Total with tax";
+    $("rst-big").textContent = money2(reversing ? r.preTax : r.total);
+    $("rst-sub").textContent = reversing
+      ? money2(r.total) + " total at " + pct(r.ratePct, 3) + " → " + pct(r.taxShare * 100, 2) + " of the total is tax"
+      : money2(r.preTax) + " before tax at " + pct(r.ratePct, 3) + " → " + money2(r.tax) + " of tax";
+
+    $("rst-tax").textContent = money2(r.tax);
+    $("rst-total").textContent = money2(r.total);
+    $("rst-share").textContent = pct(r.taxShare * 100, 2);
+    $("rst-used").textContent = pct(r.ratePct, 3);
+
+    if (r.split > 1) {
+      $("rst-take").innerHTML = "Split " + r.split + " ways: <b>" + money2(r.shareTotal) + "</b> each — " + money2(r.sharePreTax) + " of goods and " + money2(r.shareTax) + " of tax.<br>The last person may owe a cent more, because the cent rounding is not distributed.";
+    } else if (r.ratePct === 0) {
+      $("rst-take").innerHTML = "A 0% rate means none of this total is sales tax. Four states have no state sales tax at all (Alaska, Delaware, Montana, New Hampshire, Oregon); local taxes can still apply in Alaska.";
+    } else {
+      $("rst-take").innerHTML = "Tax is <b>" + pct((r.tax / (r.total || 1)) * 100, 2) + "</b> of the total and <b>" + pct(r.ratePct, 3) + "</b> of the price before tax.<br>Subtracting the rate from the total would give " + money2(r.naivePreTax) + " instead of " + money2(r.preTax) + ".";
+    }
+
+    var gh = "";
+    for (var i = 0; i < r.gridRows.length; i++) {
+      var g = r.gridRows[i];
+      var cls = Math.abs(g.ratePct - r.ratePct) < 0.0005 ? ' class="hl"' : "";
+      gh += "<tr" + cls + "><td>" + pct(g.ratePct, 3) + "</td><td class='num'>" + money2(g.preTax) + "</td><td class='num'>" + money2(g.tax) + "</td><td class='num'>" + pct(g.share * 100, 2) + "</td></tr>";
+    }
+    $("rst-grid").innerHTML = gh;
+    $("rst-grid-cap").textContent = "A " + money2(r.total) + " total, reversed at each rate";
+
+    var f = [];
+    f.push("1. <b>Pre-tax price</b> = total ÷ (1 + rate) = " + money2(r.total) + " ÷ " + (1 + r.ratePct / 100).toFixed(4) + " = <b>" + money2(r.preTax) + "</b>");
+    f.push("2. <b>Tax</b> = total − pre-tax = " + money2(r.total) + " − " + money2(r.preTax) + " = <b>" + money2(r.tax) + "</b>");
+    f.push("3. <b>One-step tax</b> = total × (rate ÷ (100 + rate)) = " + money2(r.total) + " × " + (r.ratePct / (100 + r.ratePct)).toFixed(6) + " = <b>" + money2(r.tax) + "</b>");
+    f.push("4. <b>Check</b> = pre-tax × (1 + rate) = " + money2(r.preTax) + " × " + (1 + r.ratePct / 100).toFixed(4) + " = <b>" + money2(r.preTax * (1 + r.ratePct / 100)) + "</b>");
+    f.push("5. <b>Tax on a $100 total at this rate</b> = " + money2(r.taxOnHundred) + " (the pre-tax price is " + money2(100 - r.taxOnHundred) + ")");
+    $("rst-formula").innerHTML = f.map(function (x) { return "<div>" + x + "</div>"; }).join("");
+
+    var rows = [
+      ["Divide by (1 + rate) — correct", r.preTax, r.tax, "—"],
+      ["Subtract the rate from the total", r.naivePreTax, r.naiveTax, money2(r.naiveDiff) + " too much tax"]
+    ];
+    var ch = "";
+    for (var j = 0; j < rows.length; j++) {
+      var c = j === 0 ? ' class="hl"' : "";
+      ch += "<tr" + c + "><td>" + rows[j][0] + "</td><td class='num'>" + money2(rows[j][1]) + "</td><td class='num'>" + money2(rows[j][2]) + "</td><td>" + rows[j][3] + "</td></tr>";
+    }
+    $("rst-compare").innerHTML = ch;
+
+    $("rst-method").innerHTML = [
+      "<div><b>Reverse</b> = total ÷ (1 + rate ÷ 100). Used when the total already includes tax.</div>",
+      "<div><b>Forward</b> = price × (rate ÷ 100), added to the price. Used when you are quoting a price before tax.</div>",
+      "<div><b>Split</b> = each result ÷ number of people, rounded to the cent for display.</div>",
+      "<div><b>Grid</b> = the same total reversed at each published rate, so an unknown rate can be matched against a receipt.</div>"
+    ].join("");
+
+    syncChips(r.ratePct);
+    return r;
+  }
+
+  function csvCell(v) {
+    var s = String(v == null ? "" : v);
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+  function downloadCSV() {
+    var r = state.result || render();
+    var rows = [
+      ["Reverse Sales Tax Calculator 2026"],
+      ["Generated", new Date().toISOString().slice(0, 10)],
+      ["Basis", "Pre-tax = total / (1 + rate)"],
+      [],
+      ["Input", "Value"],
+      ["Amount", r.amount],
+      ["Mode", r.mode === "included" ? "Tax included in amount" : "Tax added to amount"],
+      ["Sales tax rate (%)", r.ratePct],
+      ["Split between", r.split],
+      [],
+      ["Result", "Value"],
+      ["Price before tax", Math.round(r.preTax * 100) / 100],
+      ["Sales tax", Math.round(r.tax * 100) / 100],
+      ["Total", Math.round(r.total * 100) / 100],
+      ["Tax as % of total", Math.round(r.taxShare * 1000000) / 10000],
+      ["Per person, total", Math.round(r.shareTotal * 100) / 100],
+      ["Per person, pre-tax", Math.round(r.sharePreTax * 100) / 100],
+      ["Per person, tax", Math.round(r.shareTax * 100) / 100],
+      [],
+      ["Rate (%)", "Pre-tax", "Tax", "Tax % of total"]
+    ];
+    for (var i = 0; i < r.gridRows.length; i++) {
+      var g = r.gridRows[i];
+      rows.push([g.ratePct, Math.round(g.preTax * 100) / 100, Math.round(g.tax * 100) / 100, Math.round(g.share * 10000) / 100]);
+    }
+    var out = rows.map(function (row) { return row.map(csvCell).join(","); }).join("\r\n");
+    if (typeof Blob === "undefined" || typeof URL === "undefined" || !URL.createObjectURL) return;
+    var blob = new Blob(["\ufeff" + out], { type: "text/csv;charset=utf-8;" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "reverse-sales-tax-2026.csv";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+  }
+
+  function buildPrint() {
+    var r = state.result || render();
+    var rows = [
+      ["Amount entered", money2(r.amount) + (r.mode === "included" ? " (tax included)" : " (before tax)")],
+      ["Sales tax rate", pct(r.ratePct, 3)],
+      ["Price before tax", money2(r.preTax)],
+      ["Sales tax", money2(r.tax)],
+      ["Total", money2(r.total)],
+      ["Tax as % of total", pct(r.taxShare * 100, 2)],
+      ["Split between", String(r.split) + " people"],
+      ["Each pays", money2(r.shareTotal) + " (" + money2(r.sharePreTax) + " + " + money2(r.shareTax) + " tax)"],
+      ["Subtracting the rate would give", money2(r.naivePreTax) + " pre-tax / " + money2(r.naiveTax) + " tax"]
+    ];
+    var tr = rows.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='num'>" + x[1] + "</td></tr>"; }).join("");
+    $("print-report").innerHTML =
+      "<h1>Reverse sales tax — estimate for 2026</h1>" +
+      "<p class='pr-sub'>Generated " + new Date().toISOString().slice(0, 10) + " · Price before tax = total ÷ (1 + rate)</p>" +
+      "<table>" + tr + "</table>" +
+      "<h2>Method</h2>" +
+      "<p class='pr-sub'>Sales tax is charged on the price before tax, so the total is the price multiplied by (1 + rate). Reversing it means dividing the total by (1 + rate); subtracting the rate from the total overstates the tax. Combined rates are state plus local. Source: Tax Foundation, State and Local Sales Tax Rates 2026.</p>" +
+      "<p class='pr-note'>Estimates only, not tax advice. Local rates differ by address. Page updated December 9, 2026.</p>";
+  }
+
+  ["rst-amount", "rst-rate", "rst-split"].forEach(function (id) {
+    var el = $(id);
+    if (el) { el.addEventListener("input", render); el.addEventListener("change", render); }
+  });
+  var modeEl = $("rst-mode");
+  if (modeEl) modeEl.addEventListener("change", render);
+
+  for (var pi = 0; pi < Calc.PRESETS.length; pi++) {
+    (function (p) {
+      var b = $("rst-p-" + p.key);
+      if (!b) return;
+      b.addEventListener("click", function () {
+        $("rst-rate").value = p.rate;
+        render();
+      });
+    })(Calc.PRESETS[pi]);
+  }
+  var zeroBtn = $("rst-p-zero");
+  if (zeroBtn) {
+    zeroBtn.addEventListener("click", function () {
+      $("rst-rate").value = 0;
+      render();
+    });
+  }
+
+  $("rst-csv").addEventListener("click", downloadCSV);
+  $("rst-print").addEventListener("click", function () { buildPrint(); if (typeof window !== "undefined" && window.print) window.print(); });
+  $("rst-reset").addEventListener("click", function () {
+    $("rst-amount").value = 108.25;
+    $("rst-rate").value = 8.25;
+    $("rst-mode").value = "included";
+    $("rst-split").value = 1;
+    render();
+  });
+
+  var form = $("rst-form");
+  if (form) form.addEventListener("submit", function (e) { if (e && e.preventDefault) e.preventDefault(); return false; });
+
+  render();
+})();
+</script>
+
+<noscript><p style="padding:12px;background:#fff5e9;border-radius:8px;font-size:14px;">This calculator needs JavaScript. The written method and examples above work without it.</p></noscript>
+</body>
+</html>

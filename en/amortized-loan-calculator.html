@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amortized Loan Calculator 2026: Payment and Schedule</title>
+<meta name="description" content="$300,000 at 7.21% for 30 years is $2,038.40 a month and $433,822.52 of interest. See the payment, the full amortization schedule, and what an extra payment saves.">
+<link rel="canonical" href="https://peem931029-cell.github.io/lifechange-pick/en/amortized-loan-calculator.html">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="theme-color" content="#0d1f1a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amortized Loan Calculator 2026: Payment and Schedule">
+<meta property="og:description" content="$300,000 at 7.21% for 30 years is $2,038.40 a month and $433,822.52 of interest. See the payment, the full amortization schedule, and what an extra payment saves.">
+<meta property="og:url" content="https://peem931029-cell.github.io/lifechange-pick/en/amortized-loan-calculator.html">
+<meta property="og:site_name" content="Pay &amp; Tax Tools">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1f1a'/%3E%3Ctext x='32' y='44' font-size='26' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%237ff0c4' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Amortized Loan Calculator 2026",
+  "url": "https://peem931029-cell.github.io/lifechange-pick/en/amortized-loan-calculator.html",
+  "description": "Monthly payment, total interest, a full amortization schedule and the effect of extra payments on a fixed-rate loan.",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Loan calculator",
+  "operatingSystem": "Any (runs in a web browser)",
+  "browserRequirements": "JavaScript enabled",
+  "isAccessibleForFree": true,
+  "inLanguage": "en-US",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pay & Tax Tools"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://peem931029-cell.github.io/lifechange-pick/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Amortized Loan Calculator 2026"
+    }
+  ]
+}
+</script>
+<style>
+
+:root{
+  --ink:#15181e;--body:#3d4550;--muted:#69727e;--line:#e3e6ea;--soft:#f4f5f7;--paper:#fff;--page:#f5f6f7;
+  --acc:#11604b;--acc-soft:#e9f5f0;--mint:#7ff0c4;--warm:#b3540a;--warm-soft:#fff5e9;--bad:#a2211a;--bad-soft:#fdf0ee;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--body);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em;line-height:1.24}
+h1{font-size:clamp(26px,4.8vw,35px);font-weight:800}
+h2{font-size:clamp(20px,3.2vw,23px);font-weight:750;margin:0 0 10px}
+h3{font-size:17px;font-weight:700;margin:22px 0 6px}
+p{margin:0 0 12px}
+a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+ul,ol{margin:0 0 14px;padding-left:22px}
+li{margin:0 0 6px}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:14px;height:56px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:-.02em;font-size:15px;flex:0 0 auto}
+.brand i{width:26px;height:26px;border-radius:8px;background:#0d1f1a;color:var(--mint);display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.02em}
+.top nav{margin-left:auto;display:flex;gap:4px;font-size:13.5px;font-weight:650;overflow-x:auto;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{color:var(--muted);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+.top nav a[aria-current]{color:var(--ink);background:var(--soft)}
+@media (max-width:480px){.brand .bt{display:none}.top nav{font-size:12.5px}.top nav a{padding:7px 8px}}
+.crumb{font-size:12.5px;color:var(--muted);padding:16px 0 0}
+.crumb a{color:var(--muted);text-decoration:none}
+.crumb a:hover{color:var(--acc)}
+.crumb span{margin:0 6px;color:#b6bcc5}
+header.head{padding:8px 0 18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--acc);margin:14px 0 10px}
+.kicker b{background:var(--acc-soft);border-radius:999px;padding:4px 9px;font-weight:750;letter-spacing:.06em}
+.lede{font-size:16.5px;max-width:64ch;margin:12px 0 0;color:var(--body)}
+.stamp{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:12px}
+.stamp span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:5px;height:5px;border-radius:50%;background:#9aa3ae;display:inline-block}
+.tool{display:grid;gap:16px;margin:6px 0 8px}
+@media (min-width:780px){.tool{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:start}.panel{position:sticky;top:16px}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:400px){.form-grid{grid-template-columns:1fr}}
+.field{display:block}
+.field span{display:block;font-size:13px;font-weight:650;color:#2c3440;margin-bottom:5px}
+.field em{font-style:normal;font-weight:450;color:var(--muted);font-size:11.5px;display:block;margin-top:1px}
+.field input,.field select{width:100%;padding:11px 12px;border:1px solid #d6dae1;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:16px;line-height:1.3;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 49%,#69727e 50%),linear-gradient(-45deg,transparent 49%,#69727e 50%);background-size:6px 6px,6px 6px;background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-repeat:no-repeat;padding-right:34px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(17,96,75,.14)}
+.unit{position:relative}
+.unit b{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:12.5px;font-weight:600;color:var(--muted);pointer-events:none}
+.unit input{padding-right:30px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.chips button{appearance:none;border:1px solid #d6dae1;background:#fff;color:#3d4550;border-radius:999px;font:inherit;font-size:12.5px;font-weight:650;padding:5px 11px;cursor:pointer}
+.chips button:hover{border-color:var(--acc);color:var(--acc)}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.adv{border-top:1px dashed var(--line);margin-top:14px;padding-top:12px}
+.adv summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--acc);list-style:none}
+.adv summary::-webkit-details-marker{display:none}
+.adv summary:before{content:"+ ";font-weight:800}
+.adv[open] summary:before{content:"– "}
+.adv .form-grid{margin-top:12px}
+.hint{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{appearance:none;border:1px solid transparent;border-radius:10px;font:inherit;font-size:14px;font-weight:700;padding:11px 15px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.btn-primary{background:var(--acc);color:#fff}
+.btn-primary:hover{background:#0d4d3c}
+.btn-ghost{background:#fff;border-color:#d6dae1;color:var(--ink)}
+.btn-ghost:hover{border-color:#b9c0ca;background:#fafbfc}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:15px;height:15px;flex:0 0 auto}
+.out{background:#0d1f1a;color:#fff;border-radius:var(--r);padding:20px 18px 16px;border:1px solid #0d1f1a}
+.out .cap{font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:#96b3a8;margin:0 0 2px;font-weight:650}
+.out .big{font-size:clamp(36px,7.6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.06;margin:2px 0 4px;color:var(--mint);font-variant-numeric:tabular-nums}
+.out .sub{font-size:13.5px;color:#b9cec5;margin:0}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.kpi{background:rgba(255,255,255,.07);border-radius:10px;padding:9px 11px}
+.kpi span{display:block;font-size:11px;color:#9db8ae;letter-spacing:.02em}
+.kpi b{display:block;font-size:15px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums;color:#fff}
+.take{margin-top:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:10px;font-size:13px;color:#c8dbd4}
+.take b{color:#fff;font-variant-numeric:tabular-nums}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+section.block{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin:14px 0}
+section.block h2{margin-top:0}
+.tbl-wrap{overflow-x:auto;margin:12px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--muted);padding:0 0 7px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);background:#fafbfc;border-bottom:1px solid #dde1e6;font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.total td{font-weight:750;color:var(--ink);background:#fafbfc}
+tr.hl td{background:var(--acc-soft);font-weight:700}
+tr.soft td{color:var(--muted)}
+.factor div{font-size:13.5px;padding:7px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.factor div:first-child{border-top:0}
+.factor div b{color:var(--ink)}
+details.qa{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 8px;background:#fff}
+details.qa summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:15px;list-style:none}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary:before{content:"Q ";color:var(--acc);font-weight:800}
+details.qa p{margin:8px 0 0;font-size:14.5px}
+.links{display:grid;gap:8px;margin:12px 0 0}
+@media (min-width:620px){.links{grid-template-columns:1fr 1fr}}
+a.link{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;background:#fff;transition:border-color .15s,background .15s}
+a.link:hover{border-color:var(--acc);background:var(--acc-soft)}
+a.link b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:2px}
+a.link span{display:block;font-size:12.5px;color:var(--muted);line-height:1.45}
+.src{font-size:12.5px;color:var(--muted);line-height:1.65}
+.src li{margin-bottom:4px}
+.src a{color:var(--muted)}
+footer.foot{border-top:1px solid var(--line);background:var(--paper);margin-top:26px;padding:22px 0 34px;font-size:12.5px;color:var(--muted)}
+footer.foot p{margin:0 0 6px}
+.disclaim{background:#fbfbfc;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:12.5px;color:#5c6570;margin:12px 0 0}
+#print-report{display:none}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .top,.wrap,footer.foot,.noprint{display:none!important}
+  #print-report{display:block;width:100%;padding:0;color:#000}
+  #print-report h1{font-size:18pt;margin:0 0 2pt}
+  #print-report h2{font-size:12pt;margin:12pt 0 4pt;border-bottom:1px solid #999;padding-bottom:2pt}
+  #print-report table{width:100%;border-collapse:collapse;font-size:9.5pt}
+  #print-report th,#print-report td{border-bottom:1px solid #ccc;padding:3pt 4pt;text-align:left}
+  #print-report td.num{text-align:right}
+  #print-report .pr-sub{font-size:9pt;color:#444;margin:0 0 8pt}
+  #print-report .pr-note{font-size:8.5pt;color:#444;margin-top:10pt;line-height:1.5}
+  .noprint{display:none!important}
+}
+.grid2{display:grid;gap:8px;margin-top:12px}
+@media (min-width:560px){.grid2{grid-template-columns:1fr 1fr}}
+.tbl-scroll{max-height:380px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin:12px 0 6px}
+.tbl-scroll table{margin:0}
+.tbl-scroll thead th{position:sticky;top:0;z-index:2}
+.warn{background:var(--bad-soft);border:1px solid #f0c9c4;color:var(--bad);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.5;margin:10px 0 0}
+.warn:empty{display:none}
+.pill{display:inline-block;font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);background:var(--acc-soft);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.flag{font-size:12px;color:var(--warm);font-weight:650}
+.mono{font-variant-numeric:tabular-nums}
+.mini{font-size:12px;color:var(--muted);margin:6px 0 0}
+.chips{row-gap:6px}
+.chips .lab{font-size:12px;font-weight:700;color:var(--muted);margin-right:2px;align-self:center}
+.out .big.sm{font-size:clamp(30px,6.6vw,38px)}
+</style>
+</head>
+<body>
+<div class="top noprint">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><i>P$</i><span class="bt">Pay &amp; Tax Tools</span></a>
+    <nav aria-label="Site">
+      <a href="index.html">All calculators</a>
+      <a href="hourly-to-salary-calculator.html">Hourly to salary</a>
+      <a href="no-tax-on-overtime-calculator.html">Overtime tax</a>
+      <a href="reverse-sales-tax-calculator.html">Reverse sales tax</a>
+      <a href="amortized-loan-calculator.html" aria-current="page">Loan payment</a>
+      <a href="compound-interest-calculator.html">Compound interest</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="crumb noprint"><a href="index.html">Home</a><span>/</span>Amortized loan</div>
+  <header class="head">
+    <div class="kicker noprint"><b>2026 rates</b> Fixed-rate amortization</div>
+    <h1>Amortized Loan Calculator 2026: Payment, Interest and Schedule</h1>
+    <p class="lede">$300,000 at 7.21% over 30 years is <strong>$2,038.40 a month</strong>. You pay <strong>$433,822.52 of interest</strong> and $733,822.52 in total, and the first payment is $1,802.50 of interest and $235.90 of principal. Change the loan, the rate or the extra payment below and the payment, the schedule and the payoff date all follow.</p>
+    <div class="stamp">
+      <span><i class="dot"></i>Updated December 9, 2026</span>
+      <span><i class="dot"></i>30-year fixed reference 7.21%</span>
+      <span><i class="dot"></i>Principal and interest only</span>
+    </div>
+  </header>
+
+  <div class="tool">
+    <form class="card noprint" id="ln-form">
+      <div class="form-grid">
+        <label class="field"><span>Loan amount</span>
+          <div class="unit"><input id="ln-amount" type="number" inputmode="decimal" min="0" max="5000000" step="1000" value="300000"><b>$</b></div>
+        </label>
+        <label class="field"><span>Annual interest rate <em>Nominal, fixed</em></span>
+          <div class="unit"><input id="ln-rate" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="7.21"><b>%</b></div>
+        </label>
+        <label class="field"><span>Term</span>
+          <div class="unit"><input id="ln-years" type="number" inputmode="numeric" min="1" max="50" step="1" value="30"><b>years</b></div>
+        </label>
+        <label class="field"><span>Extra every month <em>Optional, goes to principal</em></span>
+          <div class="unit"><input id="ln-extra" type="number" inputmode="decimal" min="0" max="10000" step="10" value="0"><b>$</b></div>
+        </label>
+        <label class="field"><span>First payment month</span>
+          <input id="ln-start" type="month" value="2026-12">
+        </label>
+        <label class="field"><span>One-time lump sum <em>Optional</em></span>
+          <div class="unit"><input id="ln-lump" type="number" inputmode="decimal" min="0" max="1000000" step="1000" value="0"><b>$</b></div>
+        </label>
+        <label class="field"><span>Lump sum applied in month</span>
+          <input id="ln-lump-month" type="number" inputmode="numeric" min="1" max="600" step="1" value="12">
+        </label>
+      </div>
+      <div class="chips" id="ln-chips" aria-label="Common loan presets">
+        <span class="lab">Presets:</span>
+        <button type="button" id="ln-p-house" data-amount="300000" data-rate="7.21" data-years="30" aria-pressed="true">$300k mortgage 7.21%</button>
+        <button type="button" id="ln-p-house15" data-amount="300000" data-rate="6.5" data-years="15">$300k 15-year 6.50%</button>
+        <button type="button" id="ln-p-car" data-amount="25000" data-rate="7.54" data-years="5">$25k auto 7.54%</button>
+        <button type="button" id="ln-p-student" data-amount="35000" data-rate="6.53" data-years="10">$35k student 6.53%</button>
+      </div>
+      <p class="warn" id="ln-warn"></p>
+      <p class="hint">Payment covers principal and interest only. Property tax, homeowners insurance, mortgage insurance and HOA dues are billed separately unless your lender escrows them.</p>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="ln-print"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5V2h8v3M4 11H2V6h12v5h-2M4 9h8v5H4z"/></svg>Print / save PDF</button>
+        <button class="btn btn-ghost" type="button" id="ln-csv"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v8m0 0L5 7m3 3l3-3M3 13h10"/></svg>Download full schedule</button>
+        <button class="btn btn-ghost" type="button" id="ln-reset">Reset to $300,000</button>
+      </div>
+    </form>
+
+    <div class="panel">
+      <div class="out" aria-live="polite">
+        <p class="cap">Monthly payment</p>
+        <p class="big" id="ln-payment">$0</p>
+        <p class="sub" id="ln-sub">—</p>
+        <div class="kpis">
+          <div class="kpi"><span>Total interest</span><b id="ln-interest">$0</b></div>
+          <div class="kpi"><span>Total paid</span><b id="ln-total">$0</b></div>
+          <div class="kpi"><span>First payment interest</span><b id="ln-first-interest">$0</b></div>
+          <div class="kpi"><span>Payoff date</span><b id="ln-payoff">—</b></div>
+        </div>
+        <p class="take" id="ln-take">—</p>
+      </div>
+      <p class="note">Reference rates: 30-year fixed 7.21%, 15-year fixed 6.50% (Freddie Mac PMMS, December 3, 2026). Your own quote is the number to use.</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>Year by year</h2>
+    <p>The split between interest and principal moves every year. In year one most of the payment is interest; by the last year almost none of it is.</p>
+    <div class="tbl-wrap">
+      <table>
+        <caption id="ln-year-cap">Total by calendar year</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col" class="num">Paid</th><th scope="col" class="num">Interest</th><th scope="col" class="num">Principal</th><th scope="col" class="num">Balance</th></tr></thead>
+        <tbody id="ln-year-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>The first 12 payments</h2>
+    <div class="tbl-wrap">
+      <div class="tbl-scroll">
+        <table>
+          <caption id="ln-first-cap">Every line of the first year</caption>
+          <thead><tr><th scope="col">#</th><th scope="col">Date</th><th scope="col" class="num">Payment</th><th scope="col" class="num">Interest</th><th scope="col" class="num">Principal</th><th scope="col" class="num">Balance</th></tr></thead>
+          <tbody id="ln-first12"></tbody>
+        </table>
+      </div>
+    </div>
+    <p><a class="link" href="index.html">CSV export</a> writes every line of the schedule, not just the first year — that is the file to open in Excel if you want to model your own extra payments or hand a schedule to a lender.</p>
+  </section>
+
+  <section class="block">
+    <h2>What an extra payment does</h2>
+    <div class="factor" id="ln-extra-compare"></div>
+    <p>An extra payment in a fixed-rate loan does one thing: it reduces the balance, and every dollar of lower balance saves the interest that dollar would have earned over the remaining term. Because the payment stays the same, the loan also finishes earlier. The two effects compound, which is why $200 a month does so much more than it looks like it should.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="num">Scheduled</th><th scope="col" class="num">With your extra</th><th scope="col" class="num">Difference</th></tr></thead>
+        <tbody id="ln-compare"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Term and rate, side by side</h2>
+    <p>The same loan amount at the same rate, paid over different terms. A shorter term raises the payment and cuts the interest; a lower rate cuts both. Neither table includes closing costs or points.</p>
+    <div class="tbl-wrap">
+      <table>
+        <caption id="ln-term-cap">Same amount and rate, different terms</caption>
+        <thead><tr><th scope="col">Term</th><th scope="col" class="num">Monthly payment</th><th scope="col" class="num">Total interest</th><th scope="col" class="num">Total paid</th></tr></thead>
+        <tbody id="ln-terms"></tbody>
+      </table>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <caption id="ln-rate-cap">Same amount and term, different rates</caption>
+        <thead><tr><th scope="col">Rate</th><th scope="col" class="num">Monthly payment</th><th scope="col" class="num">Total interest</th><th scope="col" class="num">Change vs your rate</th></tr></thead>
+        <tbody id="ln-rates"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>How amortization works</h2>
+    <p>Each payment is applied in a fixed order. First the interest for the month is taken — the balance times the annual rate divided by 12 — and whatever is left over reduces the principal. The interest is always charged on the balance that is still owed, so as the balance falls the interest portion shrinks and the principal portion grows.</p>
+    <div class="factor" id="ln-formula"></div>
+    <p>That is the whole mechanism. It is also why the early years feel like nothing is happening: at 7.21% on $300,000 the first month charges $1,802.50 of interest against a $2,038.40 payment, so only $235.90 comes off the balance. By the final year the interest on the remaining balance is a few dollars and nearly the whole payment is principal.</p>
+    <p><strong>What is not in the payment.</strong> Principal and interest only. A real mortgage bill adds property tax, homeowners insurance and sometimes mortgage insurance, which are usually escrowed monthly. Those do not amortize and they are not in this schedule.</p>
+  </section>
+
+  <section class="block">
+    <h2>Questions people actually ask</h2>
+    <details class="qa"><summary>What does "amortized" mean?</summary><p>An amortized loan has a fixed payment and a fixed end date. Part of every payment is interest and part is principal, and the mix shifts over the term until the balance reaches zero exactly at the last payment. A mortgage, a car loan and a student loan are all amortized; a credit card is not, because its minimum payment is a percentage of the balance rather than a schedule.</p></details>
+    <details class="qa"><summary>Why is most of my early payment interest?</summary><p>Because interest is charged on the outstanding balance, and the balance is at its highest in the first months. At 7.21% on $300,000 the balance accrues about $1,802 a month in interest, which is 88% of the $2,038 payment. That is not a lender trick; it is what a fixed payment plus compound interest looks like.</p></details>
+    <details class="qa"><summary>Does an extra payment go straight to principal?</summary><p>On a fixed-rate loan with no prepayment penalty, yes — the extra reduces the balance the moment it is applied, and the monthly interest charge falls in the next period. Tell the servicer to apply it to principal, because some servicers otherwise treat an extra amount as an early payment of next month and hold it rather than applying it. The calculator assumes the extra is applied to principal in the same month.</p></details>
+    <details class="qa"><summary>What interest rate should I use for a 2026 mortgage?</summary><p>For a sense of the market: 7.21% for a 30-year fixed and 6.50% for a 15-year fixed (Freddie Mac PMMS, December 3, 2026), 7.54% for a new 60-month car loan (Federal Reserve G.19). Those are averages. Your rate depends on credit score, down payment, points and the lender, so enter the number on your loan estimate — that is the one that decides your payment.</p></details>
+    <details class="qa"><summary>How is the monthly payment different from the APR?</summary><p>The payment is built from the nominal interest rate. The APR folds in lender fees — origination, points, mortgage insurance in some cases — and is always equal to or higher than the nominal rate, which is why the payment computed from the APR comes out too high. APR exists so two offers can be compared on one number; the loan is repaid at the nominal rate.</p></details>
+    <details class="qa"><summary>Why does the payoff month come out to the month I choose?</summary><p>The first payment is dated in the month you enter, and the last payment lands the number of payments later minus one. A 30-year loan paid monthly is 360 payments, so a first payment in December 2026 finishes in November 2056. If you make extra payments the loan ends earlier and the payoff date moves up.</p></details>
+  </section>
+
+  <section class="block">
+    <h2>How this calculator is built</h2>
+    <div class="factor" id="ln-method"></div>
+    <p class="note">Payment formula: M = P × i ÷ (1 − (1 + i)^−n), with i = annual rate ÷ 12 and n = months. Interest each month is the opening balance × i; principal is the payment minus that interest, plus any extra. Cents are rounded for display only; the schedule is computed in full precision and the balance is forced to zero at the final payment. Not modeled: adjustable rates, interest-only periods, prepayment penalties, escrow, PMI that drops off at 80% loan-to-value, and biweekly payment plans.</p>
+  </section>
+
+  <section class="block noprint">
+    <h2>Related</h2>
+    <div class="links">
+      <a class="link" href="compound-interest-calculator.html"><b>Compound interest calculator</b><span>The same math in reverse: what a balance grows to, with monthly contributions.</span></a>
+      <a class="link" href="hourly-to-salary-calculator.html"><b>Hourly to salary calculator</b><span>What a wage has to be to carry a payment like this one.</span></a>
+      <a class="link" href="reverse-sales-tax-calculator.html"><b>Reverse sales tax calculator</b><span>Back the tax out of a closing-cost or dealer invoice total.</span></a>
+      <a class="link" href="index.html"><b>All calculators</b><span>The full list of free 2026 pay and tax tools on this site.</span></a>
+    </div>
+    <h3>Sources</h3>
+    <ul class="src">
+      <li><a href="https://www.freddiemac.com/pmms" rel="noopener">Freddie Mac Primary Mortgage Market Survey</a> — 30-year 7.21%, 15-year 6.50% (December 3, 2026).</li>
+      <li><a href="https://www.federalreserve.gov/releases/g19/current/" rel="noopener">Federal Reserve G.19 consumer credit</a> — 60-month new car loan 7.54%.</li>
+      <li><a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/33/" rel="noopener">Regulation Z, 12 CFR 1026.33</a> — the actuarial method used for amortization and the APR.</li>
+      <li><a href="https://www.fhfa.gov/" rel="noopener">FHFA</a> — 2026 conforming loan limit $832,750 for a one-unit property.</li>
+    </ul>
+  </section>
+
+  <div class="disclaim">Estimates only, not financial advice. Figures are principal and interest and exclude taxes, insurance, mortgage insurance, HOA dues and fees. Your loan documents control the actual payment and schedule.</div>
+</div>
+
+
+<footer class="foot noprint">
+  <div class="wrap">
+    <p><strong>Pay &amp; Tax Tools</strong> — free calculators for US paychecks, overtime, sales tax and loans. No sign-up, no tracking scripts.</p>
+    <p>Page updated December 9, 2026.</p>
+  </div>
+</footer>
+
+<div id="print-report"></div>
+
+<script>
+(function () {
+  "use strict";
+  /*==CALC-CORE==*/
+  var Calc = (function () {
+    var RATES_2026 = { y30: 7.21, y15: 6.5, auto60: 7.54, student10: 6.53, conformingLimit: 832750, asOf: "December 3, 2026" };
+    var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    var MAX_AMOUNT = 5000000;
+    var MAX_RATE = 30;
+    var MAX_MONTHS = 600;
+    var TERMS = [10, 15, 20, 30];
+    var RATE_BANDS = [6, 6.25, 6.5, 6.75, 7, 7.21, 7.5, 8];
+
+    function clamp(v, lo, hi) {
+      var n = typeof v === "number" ? v : parseFloat(v);
+      if (isNaN(n) || !isFinite(n)) return lo;
+      return n < lo ? lo : (n > hi ? hi : n);
+    }
+    function round2(n) {
+      return Math.round((n + Number.EPSILON) * 100) / 100;
+    }
+    function payment(principal, ratePct, months) {
+      var p = clamp(principal, 0, MAX_AMOUNT);
+      var r = clamp(ratePct, 0, MAX_RATE);
+      var n = Math.round(clamp(months, 1, MAX_MONTHS));
+      if (p <= 0) return 0;
+      var i = r / 1200;
+      if (i === 0) return p / n;
+      return p * i / (1 - Math.pow(1 + i, -n));
+    }
+    function addMonths(year, month, k) {
+      var total = (year * 12) + (month - 1) + k;
+      return { year: Math.floor(total / 12), month: (total % 12) + 1 };
+    }
+    function dateLabel(y, m) {
+      return MONTHS[m - 1] + " " + y;
+    }
+    function run(principal, ratePct, months, extra, lump, lumpMonth, startYear, startMonth) {
+      var p = clamp(principal, 0, MAX_AMOUNT);
+      var r = clamp(ratePct, 0, MAX_RATE);
+      var n = Math.round(clamp(months, 1, MAX_MONTHS));
+      var i = r / 1200;
+      var pmt = payment(p, r, n);
+      var balance = p;
+      var schedule = [];
+      var yearly = [];
+      var totalInterest = 0;
+      var totalPaid = 0;
+      var totalExtra = 0;
+      var k = 0;
+      var yearMap = {};
+      var yearOrder = [];
+      if (p > 0) {
+        while (balance > 0.005 && k < MAX_MONTHS + 600) {
+          var interest = balance * i;
+          var basePay = pmt;
+          if (basePay > balance + interest) basePay = balance + interest;
+          var principalPart = basePay - interest;
+          if (principalPart < 0) principalPart = 0;
+          var ex = clamp(extra, 0, 100000);
+          if (lumpMonth > 0 && k + 1 === Math.round(lumpMonth)) ex += clamp(lump, 0, 1000000);
+          if (ex > balance - principalPart) ex = balance - principalPart;
+          if (ex < 0) ex = 0;
+          balance = balance - principalPart - ex;
+          if (balance < 0.005) balance = 0;
+          totalInterest += interest;
+          totalPaid += basePay + ex;
+          totalExtra += ex;
+          k++;
+          var d = addMonths(startYear, startMonth, k - 1);
+          schedule.push({
+            n: k, year: d.year, month: d.month,
+            payment: basePay + ex, interest: interest,
+            principal: principalPart, extra: ex, balance: balance
+          });
+          var key = String(d.year);
+          if (!yearMap[key]) { yearMap[key] = { year: d.year, payments: 0, interest: 0, principal: 0, extra: 0, balance: balance }; yearOrder.push(key); }
+          yearMap[key].payments += basePay + ex;
+          yearMap[key].interest += interest;
+          yearMap[key].principal += principalPart;
+          yearMap[key].extra += ex;
+          yearMap[key].balance = balance;
+        }
+      }
+      var last = k > 0 ? schedule[k - 1] : null;
+      return {
+        principal: p, ratePct: r, monthsScheduled: n, payment: pmt,
+        monthsRun: k, totalInterest: totalInterest, totalPaid: k > 0 ? totalPaid : 0,
+        totalExtra: totalExtra,
+        schedule: schedule,
+        yearly: yearOrder.map(function (key) { return yearMap[key]; }),
+        payoff: last ? { year: last.year, month: last.month, label: dateLabel(last.year, last.month) } : { year: startYear, month: startMonth, label: dateLabel(startYear, startMonth) },
+        stalled: k >= MAX_MONTHS + 600 && balance > 0.005,
+        firstInterest: schedule.length ? schedule[0].interest : 0,
+        firstPrincipal: schedule.length ? schedule[0].principal : 0,
+        negativeAmortization: p > 0 && pmt <= p * i,
+        overConforming: p > RATES_2026.conformingLimit
+      };
+    }
+    function compute(o) {
+      o = o || {};
+      var principal = clamp(o.principal, 0, MAX_AMOUNT);
+      var ratePct = clamp(o.ratePct, 0, MAX_RATE);
+      var years = clamp(o.years, 1, 50);
+      var months = Math.round(years * 12);
+      var extra = clamp(o.extra, 0, 100000);
+      var lump = clamp(o.lump, 0, 1000000);
+      var lumpMonth = Math.round(clamp(o.lumpMonth, 1, MAX_MONTHS));
+      var startYear = Math.round(clamp(o.startYear, 1970, 2200));
+      var startMonth = Math.round(clamp(o.startMonth, 1, 12));
+
+      var withExtra = run(principal, ratePct, months, extra, lump, lumpMonth, startYear, startMonth);
+      var scheduled = run(principal, ratePct, months, 0, 0, 0, startYear, startMonth);
+
+      var terms = [];
+      for (var t = 0; t < TERMS.length; t++) {
+        var mm = TERMS[t] * 12;
+        var pm = payment(principal, ratePct, mm);
+        terms.push({ years: TERMS[t], payment: pm, totalInterest: pm * mm - principal, totalPaid: pm * mm });
+      }
+      var rates = [];
+      var basePayment = payment(principal, ratePct, months);
+      for (var b = 0; b < RATE_BANDS.length; b++) {
+        var rr = RATE_BANDS[b];
+        var pm2 = payment(principal, rr, months);
+        rates.push({
+          ratePct: rr, payment: pm2, totalInterest: pm2 * months - principal,
+          diff: pm2 - basePayment
+        });
+      }
+      return {
+        principal: principal, ratePct: ratePct, years: years, months: months,
+        extra: extra, lump: lump, lumpMonth: lumpMonth,
+        startYear: startYear, startMonth: startMonth,
+        startLabel: dateLabel(startYear, startMonth),
+        payment: withExtra.payment,
+        interestSaved: scheduled.totalInterest - withExtra.totalInterest,
+        monthsSaved: scheduled.monthsRun - withExtra.monthsRun,
+        withExtra: withExtra, scheduled: scheduled,
+        terms: terms, rates: rates,
+        overConforming: principal > RATES_2026.conformingLimit,
+        conformingLimit: RATES_2026.conformingLimit
+      };
+    }
+    return {
+      compute: compute, run: run, payment: payment, addMonths: addMonths,
+      dateLabel: dateLabel, clamp: clamp, round2: round2,
+      RATES_2026: RATES_2026, MONTHS: MONTHS, TERMS: TERMS, RATE_BANDS: RATE_BANDS,
+      MAX_AMOUNT: MAX_AMOUNT, MAX_RATE: MAX_RATE, MAX_MONTHS: MAX_MONTHS
+    };
+  })();
+  /*==CALC-CORE-END*/
+
+  if (typeof module !== "undefined" && module.exports) { module.exports = Calc; return; }
+  if (typeof document === "undefined") { return; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { result: null };
+
+  function money(n) {
+    var v = Math.round(n);
+    return (v < 0 ? "-$" : "$") + String(Math.abs(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  function money2(n) {
+    var v = Math.round(n * 100) / 100;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    return (v < 0 ? "-$" : "$") + parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "." + parts[1];
+  }
+  function pct(n) {
+    return (Math.round(n * 10000) / 10000).toString() + "%";
+  }
+  function readNum(id) {
+    var el = $(id);
+    var v = el ? parseFloat(el.value) : 0;
+    return isNaN(v) ? 0 : v;
+  }
+  function readStart() {
+    var el = $("ln-start");
+    var raw = el && el.value ? String(el.value) : "2026-12";
+    var parts = raw.split("-");
+    var y = parseInt(parts[0], 10);
+    var m = parseInt(parts[1], 10);
+    if (isNaN(y)) y = 2026;
+    if (isNaN(m)) m = 12;
+    return { year: y, month: m };
+  }
+  function readInputs() {
+    var s = readStart();
+    return {
+      principal: readNum("ln-amount"),
+      ratePct: readNum("ln-rate"),
+      years: readNum("ln-years"),
+      extra: readNum("ln-extra"),
+      lump: readNum("ln-lump"),
+      lumpMonth: readNum("ln-lump-month"),
+      startYear: s.year,
+      startMonth: s.month
+    };
+  }
+
+  function render() {
+    var r = Calc.compute(readInputs());
+    state.result = r;
+
+    $("ln-payment").textContent = money2(r.payment);
+    $("ln-sub").textContent = money(r.principal) + " at " + pct(r.ratePct) + " over " + r.years + " years · " + r.months + " payments";
+    $("ln-interest").textContent = money2(r.withExtra.totalInterest);
+    $("ln-total").textContent = money2(r.withExtra.totalPaid);
+    $("ln-first-interest").textContent = money2(r.withExtra.firstInterest);
+    $("ln-payoff").textContent = r.withExtra.payoff.label;
+
+    if (r.withExtra.stalled) {
+      $("ln-warn").textContent = "This payment never clears the balance. Raise the payment, extend the term or lower the rate.";
+    } else if (r.principal <= 0) {
+      $("ln-warn").textContent = "Enter a loan amount above $0 to see a schedule.";
+    } else if (r.overConforming) {
+      $("ln-warn").textContent = "$832,750 is the 2026 conforming loan limit for a one-unit property. Above it the loan is a jumbo, which is usually priced higher than the rates shown here.";
+    } else {
+      $("ln-warn").textContent = "";
+    }
+
+    if (r.extra > 0 || r.lump > 0) {
+      $("ln-take").innerHTML = "With this extra you save <b>" + money(r.interestSaved) + "</b> of interest and finish <b>" + r.monthsSaved + " months</b> earlier — " + r.withExtra.payoff.label + " instead of " + r.scheduled.payoff.label + ".<br>Total extra paid into principal: " + money2(r.withExtra.totalExtra) + ".";
+    } else {
+      $("ln-take").innerHTML = "First payment: <b>" + money2(r.withExtra.firstInterest) + "</b> interest and <b>" + money2(r.withExtra.firstPrincipal) + "</b> principal.<br>Add an extra monthly amount to see what it saves.";
+    }
+
+    var yh = "";
+    for (var i = 0; i < r.withExtra.yearly.length; i++) {
+      var y = r.withExtra.yearly[i];
+      yh += "<tr><td>" + y.year + "</td><td class='num'>" + money(y.payments) + "</td><td class='num'>" + money(y.interest) + "</td><td class='num'>" + money(y.principal + y.extra) + "</td><td class='num'>" + money(y.balance) + "</td></tr>";
+    }
+    $("ln-year-rows").innerHTML = yh;
+    $("ln-year-cap").textContent = r.startLabel + " to " + r.withExtra.payoff.label + " · " + r.withExtra.monthsRun + " payments";
+
+    var fh = "";
+    var first12 = r.withExtra.schedule.slice(0, 12);
+    for (var j = 0; j < first12.length; j++) {
+      var s = first12[j];
+      fh += "<tr><td>" + s.n + "</td><td>" + Calc.dateLabel(s.year, s.month) + "</td><td class='num'>" + money2(s.payment) + "</td><td class='num'>" + money2(s.interest) + "</td><td class='num'>" + money2(s.principal + s.extra) + "</td><td class='num'>" + money2(s.balance) + "</td></tr>";
+    }
+    $("ln-first12").innerHTML = fh;
+    $("ln-first-cap").textContent = "First 12 of " + r.withExtra.monthsRun + " payments";
+
+    $("ln-extra-compare").innerHTML = [
+      "<div><b>Payment</b> = " + money2(r.payment) + " for " + r.months + " months" + (r.extra > 0 ? " plus " + money2(r.extra) + " extra" : "") + (r.lump > 0 ? " and a " + money(r.lump) + " lump sum in month " + r.lumpMonth : "") + "</div>",
+      "<div><b>Interest saved</b> = " + money(r.interestSaved) + " (from " + money(r.scheduled.totalInterest) + " to " + money(r.withExtra.totalInterest) + ")</div>",
+      "<div><b>Time saved</b> = " + r.monthsSaved + " months · payoff moves from " + r.scheduled.payoff.label + " to " + r.withExtra.payoff.label + "</div>"
+    ].join("");
+
+    var ch = "";
+    var cmp = [
+      ["Months to payoff", String(r.scheduled.monthsRun), String(r.withExtra.monthsRun), (r.monthsSaved > 0 ? "-" + r.monthsSaved : "0")],
+      ["Total interest", money(r.scheduled.totalInterest), money(r.withExtra.totalInterest), (r.interestSaved > 0 ? "-" + money(r.interestSaved) : "$0")],
+      ["Total paid", money(r.scheduled.totalPaid), money(r.withExtra.totalPaid), (r.scheduled.totalPaid - r.withExtra.totalPaid > 0 ? "-" + money(r.scheduled.totalPaid - r.withExtra.totalPaid) : "$0")],
+      ["Payoff date", r.scheduled.payoff.label, r.withExtra.payoff.label, (r.monthsSaved > 0 ? "earlier" : "same")]
+    ];
+    for (var c = 0; c < cmp.length; c++) {
+      ch += "<tr><td>" + cmp[c][0] + "</td><td class='num'>" + cmp[c][1] + "</td><td class='num'>" + cmp[c][2] + "</td><td class='num'>" + cmp[c][3] + "</td></tr>";
+    }
+    $("ln-compare").innerHTML = ch;
+
+    var th = "";
+    for (var t = 0; t < r.terms.length; t++) {
+      var tt = r.terms[t];
+      var cls = tt.years === Math.round(r.years) ? ' class="hl"' : "";
+      th += "<tr" + cls + "><td>" + tt.years + " years</td><td class='num'>" + money2(tt.payment) + "</td><td class='num'>" + money(tt.totalInterest) + "</td><td class='num'>" + money(tt.totalPaid) + "</td></tr>";
+    }
+    $("ln-terms").innerHTML = th;
+    $("ln-term-cap").textContent = money(r.principal) + " at " + pct(r.ratePct);
+
+    var rh = "";
+    for (var b = 0; b < r.rates.length; b++) {
+      var rr = r.rates[b];
+      var cls2 = Math.abs(rr.ratePct - r.ratePct) < 0.005 ? ' class="hl"' : "";
+      var d = Math.round(rr.diff);
+      var dLabel = d === 0 ? "—" : (d > 0 ? "+" + money(d) : "-" + money(Math.abs(d)));
+      rh += "<tr" + cls2 + "><td>" + pct(rr.ratePct) + "</td><td class='num'>" + money2(rr.payment) + "</td><td class='num'>" + money(rr.totalInterest) + "</td><td class='num'>" + dLabel + "</td></tr>";
+    }
+    $("ln-rates").innerHTML = rh;
+    $("ln-rate-cap").textContent = money(r.principal) + " over " + r.months + " months";
+
+    $("ln-formula").innerHTML = [
+      "<div><b>1. Monthly rate</b> = annual rate ÷ 12 = " + pct(r.ratePct) + " ÷ 12 = " + (r.ratePct / 1200).toFixed(6) + "</div>",
+      "<div><b>2. Payment</b> = P × i ÷ (1 − (1 + i)^−n) = " + money(r.principal) + " × " + (r.ratePct / 1200).toFixed(6) + " ÷ (1 − (1 + " + (r.ratePct / 1200).toFixed(6) + ")^−" + r.months + ") = <b>" + money2(r.withExtra.payment) + "</b></div>",
+      "<div><b>3. Month 1 interest</b> = " + money(r.principal) + " × " + (r.ratePct / 1200).toFixed(6) + " = <b>" + money2(r.withExtra.firstInterest) + "</b></div>",
+      "<div><b>4. Month 1 principal</b> = " + money2(r.withExtra.payment) + " − " + money2(r.withExtra.firstInterest) + " = <b>" + money2(r.withExtra.firstPrincipal) + "</b></div>",
+      "<div><b>5. Total interest</b> = payments × payment − principal = <b>" + money(r.scheduled.totalInterest) + "</b> with no extra payments</div>"
+    ].join("");
+
+    $("ln-method").innerHTML = [
+      "<div><b>M</b> = P × i ÷ (1 − (1 + i)^−n), i = annual rate ÷ 12, n = years × 12.</div>",
+      "<div><b>Interest</b> each month = opening balance × i.</div>",
+      "<div><b>Principal</b> = payment − interest, plus any extra payment and any lump sum applied that month.</div>",
+      "<div><b>Balance</b> = previous balance − principal; forced to zero at the final payment.</div>"
+    ].join("");
+    return r;
+  }
+
+  function csvCell(v) {
+    var s = String(v == null ? "" : v);
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+  function downloadCSV() {
+    var r = state.result || render();
+    var rows = [
+      ["Amortized Loan Calculator 2026"],
+      ["Generated", new Date().toISOString().slice(0, 10)],
+      ["Basis", "Fixed-rate amortization, principal and interest only"],
+      [],
+      ["Input", "Value"],
+      ["Loan amount", r.principal],
+      ["Annual interest rate (%)", r.ratePct],
+      ["Term (years)", r.years],
+      ["Monthly payment", Math.round(r.payment * 100) / 100],
+      ["Extra every month", r.extra],
+      ["One-time lump sum", r.lump],
+      ["Lump sum applied in month", r.lumpMonth],
+      ["First payment", r.startLabel],
+      [],
+      ["Result", "Value"],
+      ["Payments made", r.withExtra.monthsRun],
+      ["Payoff date", r.withExtra.payoff.label],
+      ["Total interest", Math.round(r.withExtra.totalInterest * 100) / 100],
+      ["Total paid", Math.round(r.withExtra.totalPaid * 100) / 100],
+      ["Interest saved by extra payments", Math.round(r.interestSaved * 100) / 100],
+      ["Months saved", r.monthsSaved],
+      [],
+      ["Payment #", "Date", "Payment", "Interest", "Principal", "Extra", "Balance"]
+    ];
+    for (var i = 0; i < r.withExtra.schedule.length; i++) {
+      var s = r.withExtra.schedule[i];
+      rows.push([s.n, s.year + "-" + (s.month < 10 ? "0" + s.month : s.month), Math.round(s.payment * 100) / 100, Math.round(s.interest * 100) / 100, Math.round(s.principal * 100) / 100, Math.round(s.extra * 100) / 100, Math.round(s.balance * 100) / 100]);
+    }
+    var out = rows.map(function (row) { return row.map(csvCell).join(","); }).join("\r\n");
+    if (typeof Blob === "undefined" || typeof URL === "undefined" || !URL.createObjectURL) return;
+    var blob = new Blob(["\ufeff" + out], { type: "text/csv;charset=utf-8;" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "amortization-schedule-2026.csv";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+  }
+
+  function buildPrint() {
+    var r = state.result || render();
+    var rows = [
+      ["Loan amount", money(r.principal)],
+      ["Annual rate", pct(r.ratePct)],
+      ["Term", r.years + " years (" + r.months + " payments)"],
+      ["First payment", r.startLabel],
+      ["Monthly payment (P&I)", money2(r.payment)],
+      ["Extra monthly", money2(r.extra)],
+      ["Lump sum", money(r.lump) + " in month " + r.lumpMonth],
+      ["Total interest", money(r.withExtra.totalInterest)],
+      ["Total paid", money(r.withExtra.totalPaid)],
+      ["Payoff date", r.withExtra.payoff.label],
+      ["Interest saved", money(r.interestSaved)],
+      ["Months saved", String(r.monthsSaved)]
+    ];
+    var tr = rows.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='num'>" + x[1] + "</td></tr>"; }).join("");
+    var sched = r.withExtra.schedule.slice(0, 12);
+    var sh = sched.map(function (s) {
+      return "<tr><td>" + s.n + "</td><td>" + Calc.dateLabel(s.year, s.month) + "</td><td class='num'>" + money2(s.payment) + "</td><td class='num'>" + money2(s.interest) + "</td><td class='num'>" + money2(s.principal + s.extra) + "</td><td class='num'>" + money2(s.balance) + "</td></tr>";
+    }).join("");
+    $("print-report").innerHTML =
+      "<h1>Amortized loan — estimate for 2026</h1>" +
+      "<p class='pr-sub'>Generated " + new Date().toISOString().slice(0, 10) + " · Principal and interest only</p>" +
+      "<table>" + tr + "</table>" +
+      "<h2>First 12 payments</h2>" +
+      "<table><thead><tr><th>#</th><th>Date</th><th class='num'>Payment</th><th class='num'>Interest</th><th class='num'>Principal</th><th class='num'>Balance</th></tr></thead><tbody>" + sh + "</tbody></table>" +
+      "<h2>Method</h2>" +
+      "<p class='pr-sub'>Payment = P × i ÷ (1 − (1 + i)^−n), where i is the annual rate divided by 12 and n is the number of payments. Each month's interest is the opening balance × i and the rest of the payment reduces principal. Figures exclude property tax, insurance, mortgage insurance, HOA dues and fees.</p>" +
+      "<p class='pr-note'>Estimates only, not financial advice. Page updated December 9, 2026.</p>";
+  }
+
+  ["ln-amount", "ln-rate", "ln-years", "ln-extra", "ln-lump", "ln-lump-month"].forEach(function (id) {
+    var el = $(id);
+    if (el) { el.addEventListener("input", render); el.addEventListener("change", render); }
+  });
+  var startEl = $("ln-start");
+  if (startEl) { startEl.addEventListener("input", render); startEl.addEventListener("change", render); }
+
+  var presets = [
+    { id: "ln-p-house", amount: 300000, rate: 7.21, years: 30 },
+    { id: "ln-p-house15", amount: 300000, rate: 6.5, years: 15 },
+    { id: "ln-p-car", amount: 25000, rate: 7.54, years: 5 },
+    { id: "ln-p-student", amount: 35000, rate: 6.53, years: 10 }
+  ];
+  presets.forEach(function (p) {
+    var b = $(p.id);
+    if (!b) return;
+    b.addEventListener("click", function () {
+      $("ln-amount").value = p.amount;
+      $("ln-rate").value = p.rate;
+      $("ln-years").value = p.years;
+      render();
+    });
+  });
+
+  $("ln-csv").addEventListener("click", downloadCSV);
+  $("ln-print").addEventListener("click", function () { buildPrint(); if (typeof window !== "undefined" && window.print) window.print(); });
+  $("ln-reset").addEventListener("click", function () {
+    $("ln-amount").value = 300000;
+    $("ln-rate").value = 7.21;
+    $("ln-years").value = 30;
+    $("ln-extra").value = 0;
+    $("ln-lump").value = 0;
+    $("ln-lump-month").value = 12;
+    $("ln-start").value = "2026-12";
+    render();
+  });
+
+  var form = $("ln-form");
+  if (form) form.addEventListener("submit", function (e) { if (e && e.preventDefault) e.preventDefault(); return false; });
+
+  render();
+})();
+</script>
+
+<noscript><p style="padding:12px;background:#fff5e9;border-radius:8px;font-size:14px;">This calculator needs JavaScript. The written method and examples above work without it.</p></noscript>
+</body>
+</html>

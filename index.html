@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>이거사면인생바뀜 · 전편 상품 모음</title>
-<meta name="description" content="이거사면인생바뀜 쇼핑 쇼츠 EP.01~EP.20에 나온 갓성비 아이템 46개를 한 페이지에 모았습니다. 영상별 가격과 쿠팡 링크 바로가기.">
+<title>생활 꿀템 Pick — 쇼핑 쇼츠 46개 상품 · 계산기 17종</title>
+<meta name="description" content="이거사면인생바뀜 쇼핑 쇼츠 EP.01~EP.20의 갓성비 아이템 46개와 2026년 계산기 17종(국문 12·영문 5)을 한 페이지에서. 영상별 가격·링크와 로그인 없는 무료 계산기.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="이거사면인생바뀜 · 전편 상품 모음">
-<meta property="og:description" content="영상에 나온 갓성비 아이템 46개, EP.01~20 한 페이지에.">
+<meta property="og:title" content="생활 꿀템 Pick — 쇼핑 쇼츠 46개 상품 · 계산기 17종">
+<meta property="og:description" content="영상에 나온 갓성비 아이템 46개와 무료 계산기 17종, 한 페이지에.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://peem931029-cell.github.io/lifechange-pick/">
 <meta property="og:site_name" content="이거사면인생바뀜">
@@ -194,6 +194,25 @@ footer .f-meta{margin-top:14px;font-size:11px;color:#a3a7b0}
   footer .f-nav a{background:#18191d}
   footer .f-meta{color:#767a84}
 }
+
+/* ── 허브 경로 카드 ── */
+.paths{display:grid;gap:10px;margin:16px 0 0}
+@media (min-width:720px){.paths{grid-template-columns:1fr 1fr;gap:14px}}
+a.path{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);transition:border-color .15s,transform .15s}
+a.path:hover{border-color:#ffcfb8;transform:translateY(-1px)}
+.path .p-k{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:900;color:var(--brand-ink);background:var(--brand-soft);border-radius:6px;padding:3px 7px;letter-spacing:0}
+.path h2{margin:9px 0 4px;font-size:16.5px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+.path p{margin:0;font-size:12.5px;color:var(--ink-2);line-height:1.55}
+.path ul{margin:9px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:5px}
+.path li{font-size:11px;font-weight:700;color:var(--ink-2);background:var(--line-2);border-radius:999px;padding:4px 8px}
+.path .p-go{display:inline-flex;align-items:center;gap:4px;margin-top:11px;font-size:12px;font-weight:800;color:var(--brand-ink)}
+.sect-t{display:flex;align-items:baseline;gap:8px;margin:24px 2px 8px}
+.sect-t h2{margin:0;font-size:15px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+.sect-t span{font-size:11.5px;color:var(--ink-3);font-weight:600}
+@media (prefers-color-scheme:dark){
+  a.path:hover{border-color:#5a3925}
+  .path li{background:#202227;color:#b7bac2}
+}
 </style>
 </head>
 <body>
@@ -207,6 +226,7 @@ footer .f-meta{margin-top:14px;font-size:11px;color:#a3a7b0}
     <nav class="nav" aria-label="채널 바로가기">
       <a href="./" aria-current="page"><span class="ic" aria-hidden="true">🛍️</span>꿀템 모음</a>
       <a href="calc/"><span class="ic" aria-hidden="true">🧮</span>계산기<span class="x">&nbsp;12선</span></a>
+      <a href="en/"><span class="ic" aria-hidden="true">🌐</span>English<span class="x">&nbsp;5종</span></a>
       <a href="https://tmttt.tistory.com" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📝</span>블로그</a>
       <a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📺</span>유튜브</a>
     </nav>
@@ -215,19 +235,44 @@ footer .f-meta{margin-top:14px;font-size:11px;color:#a3a7b0}
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>유튜브 쇼핑 쇼츠 · 이거사면인생바뀜</p>
-    <h1>영상에 나온 갓성비 아이템,<br>한 페이지에 모았습니다</h1>
-    <p class="lead">직접 써보고 고른 자취·생활 아이템. 영상에 나온 상품과 가격을 그대로 옮겼으니, 필요한 것만 골라 보세요.</p>
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>쇼핑 쇼츠 · 계산기 · 영문 웹툴</p>
+    <h1>영상에 나온 아이템도,<br>돈 계산도 한 곳에서</h1>
+    <p class="lead">직접 써보고 고른 생활 아이템 46개와, 직접 만든 무료 계산기 17종을 한 페이지에 모았습니다. 필요한 것만 골라 쓰세요. 로그인 없이, 입력값은 서버로 보내지 않습니다.</p>
     <div class="stats">
-      <span class="st"><b>20</b>편</span>
+      <span class="st"><b>20</b>편 쇼핑 쇼츠</span>
       <span class="st"><b>46</b>개 상품</span>
+      <span class="st"><b>12</b>종 국문 계산기</span>
+      <span class="st"><b>5</b>종 영문 계산기</span>
       <a class="yt" href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener">유튜브 채널 ↗</a>
     </div>
   </div>
 </header>
 
 <div class="wrap">
-  <p class="notice"><span class="ic" aria-hidden="true">ⓘ</span><span><b>쿠팡 파트너스 고지</b> — 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+  <section class="paths" aria-label="계산기 모음">
+    <a class="path" href="calc/">
+      <span class="p-k">🧮 계산기 12선</span>
+      <h2>2026 국문 계산기</h2>
+      <p>연말정산 환급액부터 퇴직금·4대보험·대출이자까지. 2026년 요율과 고시 기준으로 계산하고, 모바일에서 바로 씁니다.</p>
+      <ul><li>연말정산</li><li>퇴직금</li><li>4대보험</li><li>대출이자</li><li>부가세</li></ul>
+      <span class="p-go">계산기 열기 <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="path" href="en/">
+      <span class="p-k">🌐 English · US 2026</span>
+      <h2>영문 계산기 5종</h2>
+      <p>미국 세법·노동법 기준 영문 웹툴. 초과근무 절세액, 시급에서 연봉, 영수증 판매세 역산, 대출 상환, 복리.</p>
+      <ul><li>Overtime tax</li><li>Hourly → salary</li><li>Reverse sales tax</li><li>Loan payment</li><li>Compound interest</li></ul>
+      <span class="p-go">Open the tools <span aria-hidden="true">→</span></span>
+    </a>
+  </section>
+</div>
+
+<div class="wrap">
+  <p class="notice"><span class="ic" aria-hidden="true">ⓘ</span><span><b>쿠팡 파트너스 고지</b> — 아래 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+</div>
+
+<div class="wrap">
+  <div class="sect-t"><h2>영상에 나온 상품</h2><span>EP.01 ~ EP.20 · 영상별 가격</span></div>
 </div>
 
 <div class="search">
@@ -1087,6 +1132,11 @@ footer .f-meta{margin-top:14px;font-size:11px;color:#a3a7b0}
     </article>
   </div>
   <div class="empty" id="empty"><b>찾는 상품이 없어요</b>다른 단어로 검색하거나 ‘전체’를 눌러보세요.</div>
+  <a class="xlink xlink-end" href="en/">
+    <span class="k">EN</span>
+    <span class="t">US 2026 계산기 5종 — overtime · hourly · sales tax · loan · compound <b>보기</b></span>
+    <span class="ar" aria-hidden="true">→</span>
+  </a>
   <a class="xlink xlink-end" href="calc/">
     <span class="k">계산기</span>
     <span class="t">연말정산·퇴직금·4대보험·대출이자, 2026 계산기 12선 <b>보기</b></span>
@@ -1098,19 +1148,21 @@ footer .f-meta{margin-top:14px;font-size:11px;color:#a3a7b0}
   <div class="wrap">
     <div class="f-top">
       <span class="f-brand">생활 꿀템 Pick</span>
-      <span class="f-sub">이거사면인생바뀜 · 인싸정보통 계산기 12선</span>
+      <span class="f-sub">이거사면인생바뀜 쇼핑 쇼츠 · 계산기 12선 · 영문 계산기 5종</span>
     </div>
     <nav class="f-nav" aria-label="사이트 바로가기">
       <a href="./"><span aria-hidden="true">🛍️</span>꿀템 모음</a>
       <a href="calc/"><span aria-hidden="true">🧮</span>계산기 12선</a>
+      <a href="en/"><span aria-hidden="true">🌐</span>영문 계산기 5종</a>
       <a href="https://tmttt.tistory.com" target="_blank" rel="noopener"><span aria-hidden="true">📝</span>인싸정보통</a>
       <a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener"><span aria-hidden="true">📺</span>@lifechange_pick</a>
       <a href="https://www.threads.com/@piem92" target="_blank" rel="noopener"><span aria-hidden="true">🧵</span>스레드 @piem92</a>
     </nav>
     <p><b>상품 안내</b> — 이 페이지는 채널 영상 EP.01~EP.20에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
+    <p><b>계산기 안내</b> — 계산기는 모두 브라우저에서만 동작하며 입력값을 서버로 보내지 않습니다. 결과는 참고용 추정치입니다.</p>
     <p><b>쿠팡 파트너스 고지</b> — 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p><b>면책</b> — 상품 정보·가격·재고·상품평 수는 쿠팡 판매 페이지 기준이며 시점에 따라 달라질 수 있습니다. 구매 결정과 책임은 구매자에게 있습니다.</p>
-    <p class="f-meta">최종 업데이트 2026-12-07 · © 2026 생활 꿀템 Pick</p>
+    <p class="f-meta">최종 업데이트 2026-12-09 · © 2026 생활 꿀템 Pick</p>
   </div>
 </footer>
 
