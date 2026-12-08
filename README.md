@@ -5,7 +5,8 @@
 
 - 허브(쇼핑 모음): https://peem931029-cell.github.io/lifechange-pick/
 - 계산기 허브: https://peem931029-cell.github.io/lifechange-pick/calc/
-- 구성: `index.html` (단일 파일, CSS·JS 포함) + `assets/` (상품 썸네일 240×240 webp, 공유 카드) + `calc/` (2026 필수 계산기 12선 허브) + `tools/`
+- 영문 웹툴 허브: https://peem931029-cell.github.io/lifechange-pick/en/
+- 구성: `index.html` (단일 파일, CSS·JS 포함) + `assets/` (상품 썸네일 240×240 webp, 공유 카드) + `calc/` (2026 필수 계산기 12선 허브) + `en/` (영문 마이크로 웹툴) + `sitemap.xml` + `tools/`
 
 ## 공통 UI
 
@@ -35,6 +36,20 @@
 나머지 11종은 `12월 8일부터 매일 한 편` 문구와 함께 '공개 예정' 카드로 둡니다.
 계산기가 발행되면 해당 카드의 `state soon` 배지를 지우고 `a` 태그로 감싸 티스토리 URL을 겁니다.
 공유 카드 이미지(`assets/og-calc.jpg`)는 `python3 tools/make_og.py`로 다시 만듭니다.
+
+## 영문 웹툴 (`en/`)
+
+미국 롱테일 검색을 겨냥한 영문 계산기입니다. 국문 사이트와 시장이 분리되어 있어 상단 바·디자인·브랜드(`Pay & Tax Tools`)를 따로 씁니다.
+
+| 경로 | 내용 |
+| --- | --- |
+| `en/index.html` | 영문 허브 (두 툴 소개·원칙·준비 중 3종) |
+| `en/no-tax-on-overtime-calculator.html` | No Tax on Overtime Calculator 2026 — OBBBA §225 절세액 |
+| `en/hourly-to-salary-calculator.html` | Hourly to Salary Calculator 2026 |
+
+- 각 파일은 CSS·JS를 포함한 **단일 HTML**이고 외부 CDN·폰트·이미지·스크립트가 없습니다. `en/` 안에서 상대 링크(`index.html`, `no-tax-...html`)로만 서로 연결됩니다.
+- canonical·og:url은 `https://peem931029-cell.github.io/lifechange-pick/en/...` 기준으로 고정되어 있습니다. 다른 경로로 옮길 때는 두 태그를 먼저 바꿉니다.
+- 원본·검증 스크립트는 저장소 밖 `work/global_tools/`에 있습니다(테스트 189건·구조/DOM 검증 174건). 배포본을 고칠 때는 원본을 고친 뒤 다시 복사합니다.
 
 ## 고지
 
