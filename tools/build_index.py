@@ -251,10 +251,10 @@ __CSS__
   <div class="wrap">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>쇼핑 쇼츠 · 계산기 · 영문 웹툴</p>
     <h1>영상에 나온 아이템도,<br>돈 계산도 한 곳에서</h1>
-    <p class="lead">직접 써보고 고른 생활 아이템 50개와, 직접 만든 무료 계산기 17종을 한 페이지에 모았습니다. 필요한 것만 골라 쓰세요. 로그인 없이, 입력값은 서버로 보내지 않습니다.</p>
+    <p class="lead">직접 써보고 고른 생활 아이템 51개와, 직접 만든 무료 계산기 17종을 한 페이지에 모았습니다. 필요한 것만 골라 쓰세요. 로그인 없이, 입력값은 서버로 보내지 않습니다.</p>
     <div class="stats">
-      <span class="st"><b>24</b>편 쇼핑 쇼츠</span>
-      <span class="st"><b>50</b>개 상품</span>
+      <span class="st"><b>25</b>편 쇼핑 쇼츠</span>
+      <span class="st"><b>51</b>개 상품</span>
       <span class="st"><b>12</b>종 국문 계산기</span>
       <span class="st"><b>5</b>종 영문 계산기</span>
       <a class="yt" href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener">유튜브 채널 ↗</a>
@@ -286,7 +286,7 @@ __CSS__
 </div>
 
 <div class="wrap">
-  <div class="sect-t"><h2>영상에 나온 상품</h2><span>EP.01 ~ EP.24 · 영상별 가격</span></div>
+  <div class="sect-t"><h2>영상에 나온 상품</h2><span>EP.01 ~ EP.25 · 영상별 가격</span></div>
 </div>
 
 <div class="search">
@@ -296,12 +296,12 @@ __CSS__
       <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품명·테마·화수 검색 (예: 가습기)" aria-label="상품 검색">
       <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
-    <div class="chips" role="group" aria-label="테마 필터"><button class="chip is-on" type="button" data-tag="전체">전체</button><button class="chip" type="button" data-tag="스팀다리미">스팀다리미</button><button class="chip" type="button" data-tag="계란찜기">계란찜기</button><button class="chip" type="button" data-tag="구강세정기">구강세정기</button><button class="chip" type="button" data-tag="선물·디퓨저">선물·디퓨저</button><button class="chip" type="button" data-tag="침실·난방">침실·난방</button><button class="chip" type="button" data-tag="자취·조명">자취·조명</button><button class="chip" type="button" data-tag="제습·결로">제습·결로</button><button class="chip" type="button" data-tag="거실·카펫">거실·카펫</button><button class="chip" type="button" data-tag="손님맞이">손님맞이</button><button class="chip" type="button" data-tag="주방·기름때">주방·기름때</button><button class="chip" type="button" data-tag="데스크·선정리">데스크·선정리</button><button class="chip" type="button" data-tag="창문·문틈">창문·문틈</button><button class="chip" type="button" data-tag="옷장·수납">옷장·수납</button><button class="chip" type="button" data-tag="현관·신발장">현관·신발장</button><button class="chip" type="button" data-tag="냉장고">냉장고</button><button class="chip" type="button" data-tag="싱크대">싱크대</button><button class="chip" type="button" data-tag="욕실">욕실</button><button class="chip" type="button" data-tag="빨래">빨래</button><button class="chip" type="button" data-tag="먼지·털">먼지·털</button><button class="chip" type="button" data-tag="온열">온열</button><button class="chip" type="button" data-tag="가습기">가습기</button><button class="chip" type="button" data-tag="보풀제거기">보풀제거기</button><button class="chip" type="button" data-tag="전기그릴">전기그릴</button></div>
+    <div class="chips" role="group" aria-label="테마 필터"><button class="chip is-on" type="button" data-tag="전체">전체</button><button class="chip" type="button" data-tag="이동식 선반">이동식 선반</button><button class="chip" type="button" data-tag="스팀다리미">스팀다리미</button><button class="chip" type="button" data-tag="계란찜기">계란찜기</button><button class="chip" type="button" data-tag="구강세정기">구강세정기</button><button class="chip" type="button" data-tag="선물·디퓨저">선물·디퓨저</button><button class="chip" type="button" data-tag="침실·난방">침실·난방</button><button class="chip" type="button" data-tag="자취·조명">자취·조명</button><button class="chip" type="button" data-tag="제습·결로">제습·결로</button><button class="chip" type="button" data-tag="거실·카펫">거실·카펫</button><button class="chip" type="button" data-tag="손님맞이">손님맞이</button><button class="chip" type="button" data-tag="주방·기름때">주방·기름때</button><button class="chip" type="button" data-tag="데스크·선정리">데스크·선정리</button><button class="chip" type="button" data-tag="창문·문틈">창문·문틈</button><button class="chip" type="button" data-tag="옷장·수납">옷장·수납</button><button class="chip" type="button" data-tag="현관·신발장">현관·신발장</button><button class="chip" type="button" data-tag="냉장고">냉장고</button><button class="chip" type="button" data-tag="싱크대">싱크대</button><button class="chip" type="button" data-tag="욕실">욕실</button><button class="chip" type="button" data-tag="빨래">빨래</button><button class="chip" type="button" data-tag="먼지·털">먼지·털</button><button class="chip" type="button" data-tag="온열">온열</button><button class="chip" type="button" data-tag="가습기">가습기</button><button class="chip" type="button" data-tag="보풀제거기">보풀제거기</button><button class="chip" type="button" data-tag="전기그릴">전기그릴</button></div>
   </div>
 </div>
 
 <main class="wrap">
-  <p class="meta-line"><span id="count">전체 24편 · 50개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
+  <p class="meta-line"><span id="count">전체 25편 · 51개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
 __PRODUCTS__
   <div class="empty" id="empty"><b>찾는 상품이 없어요</b>다른 단어로 검색하거나 ‘전체’를 눌러보세요.</div>
   <a class="xlink xlink-end" href="en/">
@@ -330,7 +330,7 @@ __PRODUCTS__
       <a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener"><span aria-hidden="true">📺</span>@lifechange_pick</a>
       <a href="https://www.threads.com/@piem92" target="_blank" rel="noopener"><span aria-hidden="true">🧵</span>스레드 @piem92</a>
     </nav>
-    <p><b>상품 안내</b> — 이 페이지는 채널 영상 EP.01~EP.24에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
+    <p><b>상품 안내</b> — 이 페이지는 채널 영상 EP.01~EP.25에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
     <p><b>계산기 안내</b> — 계산기는 모두 브라우저에서만 동작하며 입력값을 서버로 보내지 않습니다. 결과는 참고용 추정치입니다.</p>
     <p><b>쿠팡 파트너스 고지</b> — 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p><b>면책</b> — 상품 정보·가격·재고·상품평 수는 쿠팡 판매 페이지 기준이며 시점에 따라 달라질 수 있습니다. 구매 결정과 책임은 구매자에게 있습니다.</p>
