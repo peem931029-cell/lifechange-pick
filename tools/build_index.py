@@ -217,6 +217,64 @@ a.path:hover{border-color:#ffcfb8;transform:translateY(-1px)}
   a.path:hover{border-color:#5a3925}
   .path li{background:#202227;color:#b7bac2}
 }
+
+/* ── 최신 번호별 픽 ── */
+.latest{margin:18px 0 0}
+.latest-head{display:flex;align-items:center;gap:8px;margin:0 2px 10px}
+.latest-head h2{margin:0;font-size:17px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+.latest-now{display:inline-block;margin-left:4px;padding:3px 8px;border-radius:999px;background:var(--brand);color:#fff;font-size:10.5px;font-weight:900;letter-spacing:-.01em;font-style:normal;vertical-align:3px;line-height:1.1}
+.pick-card{position:relative;background:var(--card);border:2px solid #ffc4aa;border-radius:20px;padding:18px;box-shadow:0 10px 26px rgba(255,90,31,.10);overflow:hidden}
+.pick-card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--brand),#ffb38a)}
+.pick-head{display:flex;align-items:flex-start;gap:14px}
+.pick-no{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:70px;padding:9px 10px 7px;border-radius:16px;background:var(--brand);color:#fff;line-height:1}
+.pick-no-k{font-size:9.5px;font-weight:800;letter-spacing:.12em;opacity:.9}
+.pick-no b{font-size:34px;font-weight:900;letter-spacing:-.05em;margin-top:2px}
+.pick-info{flex:1;min-width:0}
+.pick-kicker{margin:0 0 4px;font-size:11px;font-weight:800;color:var(--brand-ink);letter-spacing:-.01em}
+.pick-info h3{margin:0;font-size:19px;font-weight:900;letter-spacing:-.035em;line-height:1.3;color:var(--ink)}
+.pick-sub{margin:5px 0 0;font-size:12px;color:var(--ink-2);line-height:1.5}
+.pick-deal{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pick-price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.pick-off{display:inline-flex;align-items:center;border-radius:7px;background:var(--brand-soft);color:var(--brand-ink);font-size:11.5px;font-weight:900;padding:3px 7px}
+.pick-price b{font-size:27px;font-weight:900;letter-spacing:-.04em;color:var(--ink);line-height:1.1}
+.pick-price b span{font-size:14px;font-weight:800;margin-left:1px}
+.pick-price s{font-size:12px;color:var(--ink-3);font-weight:600}
+.pick-live{margin:0;font-size:11px;color:var(--ink-3);font-weight:600}
+.pick-points{list-style:none;display:flex;flex-wrap:wrap;gap:5px;margin:12px 0 0;padding:0}
+.pick-points li{font-size:11.5px;font-weight:700;color:var(--ink-2);background:var(--line-2);border-radius:999px;padding:5px 9px}
+.pick-cta{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;height:52px;border-radius:14px;background:var(--cta);color:#fff;font-size:16px;font-weight:900;letter-spacing:-.02em;box-shadow:0 4px 12px rgba(210,69,15,.3)}
+.pick-cta:active{transform:translateY(1px);filter:brightness(.96)}
+.pick-notice{margin:9px 2px 0;font-size:11px;line-height:1.5;color:var(--ink-3);text-align:center}
+
+/* ── 이전 상품 아카이브(접이식) ── */
+.archive{margin:22px 0 0;border-top:1px solid var(--line);padding-top:16px}
+.archive>summary{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;list-style:none;cursor:pointer;user-select:none;padding:2px 16px 4px}
+.archive>summary::-webkit-details-marker{display:none}
+.archive>summary::before{content:"▸";font-size:12px;color:var(--brand);transition:transform .15s;display:inline-block}
+.archive[open]>summary::before{transform:rotate(90deg)}
+.archive[open]>summary{margin-bottom:6px}
+.archive-t{font-size:15px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+.archive-s{font-size:11.5px;color:var(--ink-3);font-weight:600}
+.archive-body{padding:16px 16px 8px}
+@media (min-width:840px){
+  .latest{margin-top:26px}
+  .latest-head h2{font-size:20px}
+  .pick-card{padding:24px}
+  .pick-head{gap:18px}
+  .pick-no{min-width:88px;padding:12px 12px 10px}
+  .pick-no b{font-size:44px}
+  .pick-kicker{font-size:12px}
+  .pick-info h3{font-size:23px}
+  .pick-sub{font-size:13px}
+  .pick-price b{font-size:33px}
+  .pick-cta{height:56px;font-size:17px}
+  .archive-body{padding:22px 16px 8px}
+}
+@media (prefers-color-scheme:dark){
+  .pick-card{border-color:#6b3a22;box-shadow:none}
+  .pick-points li{background:#202227;color:#b7bac2}
+  .archive{border-top-color:#282a30}
+}
 </style>
 """
 
@@ -251,8 +309,9 @@ __CSS__
   <div class="wrap">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>쇼핑 쇼츠 · 계산기 · 영문 웹툴</p>
     <h1>영상에 나온 아이템도,<br>돈 계산도 한 곳에서</h1>
-    <p class="lead">직접 써보고 고른 생활 아이템 53개와, 직접 만든 무료 계산기 17종을 한 페이지에 모았습니다. 필요한 것만 골라 쓰세요. 로그인 없이, 입력값은 서버로 보내지 않습니다.</p>
+    <p class="lead">오늘의 최신 픽 <b>01번 욕실장 걸이 선반</b>부터, 그동안 소개한 생활 아이템 53개와 직접 만든 무료 계산기 17종을 한 페이지에 모았습니다. 필요한 것만 골라 쓰세요. 로그인 없이, 입력값은 서버로 보내지 않습니다.</p>
     <div class="stats">
+      <span class="st"><b>01</b>번 최신 픽</span>
       <span class="st"><b>27</b>편 쇼핑 쇼츠</span>
       <span class="st"><b>53</b>개 상품</span>
       <span class="st"><b>12</b>종 국문 계산기</span>
@@ -261,6 +320,74 @@ __CSS__
     </div>
   </div>
 </header>
+
+<div class="wrap">
+  <section class="latest" aria-labelledby="latest-title">
+    <div class="latest-head">
+      <h2 id="latest-title">🔥 번호별 바로가기 픽 <em class="latest-now">최신</em></h2>
+    </div>
+
+    <article class="pick-card" id="pick01">
+      <div class="pick-head">
+        <div class="pick-no" role="img" aria-label="01번 픽">
+          <span class="pick-no-k">PICK</span>
+          <b>01</b>
+        </div>
+        <div class="pick-info">
+          <p class="pick-kicker">오늘의 최신 픽 · 욕실 수납</p>
+          <h3>달팽이리빙 욕실장 걸이 선반</h3>
+          <p class="pick-sub">304 스테인리스 스틸 걸이형 수납 바스켓 · 슬림 390×140×335~385mm</p>
+        </div>
+      </div>
+      <div class="pick-deal">
+        <div class="pick-price">
+          <span class="pick-off">쿠폰 15%</span>
+          <b>16,910<span>원</span></b>
+          <s>19,900원</s>
+        </div>
+        <p class="pick-live">12/21 기준 쿠폰가</p>
+      </div>
+      <ul class="pick-points">
+        <li>리뷰 123개</li>
+        <li>로켓배송 · 무료배송 · 무료반품</li>
+        <li>내일(12/22) 새벽 도착</li>
+      </ul>
+      <a class="pick-cta" data-coupang="01" href="https://link.coupang.com/a/jEi5PxIEPA" target="_blank" rel="noopener sponsored" aria-label="달팽이리빙 욕실장 걸이 선반 쿠팡에서 바로가기">쿠팡에서 바로가기 <span aria-hidden="true">→</span></a>
+      <p class="pick-notice">이 페이지의 쿠팡 파트너스 링크를 통해 구매 시 일정액의 수수료를 제공받습니다.</p>
+    </article>
+  </section>
+</div>
+
+<details class="archive" id="archive">
+  <summary class="wrap"><span class="archive-t">📦 이전 상품 아카이브</span><span class="archive-s">EP.01 ~ EP.27 · 53개 상품 · 눌러서 펼치기</span></summary>
+
+<div class="search">
+  <div class="wrap">
+    <div class="search-box">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품명·테마·화수 검색 (예: 가습기)" aria-label="상품 검색">
+      <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+    <div class="chips" role="group" aria-label="테마 필터"><button class="chip is-on" type="button" data-tag="전체">전체</button><button class="chip" type="button" data-tag="암막커튼">암막커튼</button><button class="chip" type="button" data-tag="헤어드라이어">헤어드라이어</button><button class="chip" type="button" data-tag="이동식 선반">이동식 선반</button><button class="chip" type="button" data-tag="스팀다리미">스팀다리미</button><button class="chip" type="button" data-tag="계란찜기">계란찜기</button><button class="chip" type="button" data-tag="구강세정기">구강세정기</button><button class="chip" type="button" data-tag="선물·디퓨저">선물·디퓨저</button><button class="chip" type="button" data-tag="침실·난방">침실·난방</button><button class="chip" type="button" data-tag="자취·조명">자취·조명</button><button class="chip" type="button" data-tag="제습·결로">제습·결로</button><button class="chip" type="button" data-tag="거실·카펫">거실·카펫</button><button class="chip" type="button" data-tag="손님맞이">손님맞이</button><button class="chip" type="button" data-tag="주방·기름때">주방·기름때</button><button class="chip" type="button" data-tag="데스크·선정리">데스크·선정리</button><button class="chip" type="button" data-tag="창문·문틈">창문·문틈</button><button class="chip" type="button" data-tag="옷장·수납">옷장·수납</button><button class="chip" type="button" data-tag="현관·신발장">현관·신발장</button><button class="chip" type="button" data-tag="냉장고">냉장고</button><button class="chip" type="button" data-tag="싱크대">싱크대</button><button class="chip" type="button" data-tag="욕실">욕실</button><button class="chip" type="button" data-tag="빨래">빨래</button><button class="chip" type="button" data-tag="먼지·털">먼지·털</button><button class="chip" type="button" data-tag="온열">온열</button><button class="chip" type="button" data-tag="가습기">가습기</button><button class="chip" type="button" data-tag="보풀제거기">보풀제거기</button><button class="chip" type="button" data-tag="전기그릴">전기그릴</button></div>
+  </div>
+</div>
+
+<main class="wrap archive-body">
+  <p class="meta-line"><span id="count">전체 27편 · 53개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
+__PRODUCTS__
+  <div class="empty" id="empty"><b>찾는 상품이 없어요</b>다른 단어로 검색하거나 ‘전체’를 눌러보세요.</div>
+  <a class="xlink xlink-end" href="en/">
+    <span class="k">EN</span>
+    <span class="t">US 2026 계산기 5종 — overtime · hourly · sales tax · loan · compound <b>보기</b></span>
+    <span class="ar" aria-hidden="true">→</span>
+  </a>
+  <a class="xlink xlink-end" href="calc/">
+    <span class="k">계산기</span>
+    <span class="t">연말정산·퇴직금·4대보험·대출이자, 2026 계산기 12선 <b>보기</b></span>
+    <span class="ar" aria-hidden="true">→</span>
+  </a>
+</main>
+</details>
 
 <div class="wrap">
   <section class="paths" aria-label="계산기 모음">
@@ -281,41 +408,6 @@ __CSS__
   </section>
 </div>
 
-<div class="wrap">
-  <p class="notice"><span class="ic" aria-hidden="true">ⓘ</span><span><b>쿠팡 파트너스 고지</b> — 아래 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
-</div>
-
-<div class="wrap">
-  <div class="sect-t"><h2>영상에 나온 상품</h2><span>EP.01 ~ EP.27 · 영상별 가격</span></div>
-</div>
-
-<div class="search">
-  <div class="wrap">
-    <div class="search-box">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
-      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품명·테마·화수 검색 (예: 가습기)" aria-label="상품 검색">
-      <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
-    </div>
-    <div class="chips" role="group" aria-label="테마 필터"><button class="chip is-on" type="button" data-tag="전체">전체</button><button class="chip" type="button" data-tag="암막커튼">암막커튼</button><button class="chip" type="button" data-tag="헤어드라이어">헤어드라이어</button><button class="chip" type="button" data-tag="이동식 선반">이동식 선반</button><button class="chip" type="button" data-tag="스팀다리미">스팀다리미</button><button class="chip" type="button" data-tag="계란찜기">계란찜기</button><button class="chip" type="button" data-tag="구강세정기">구강세정기</button><button class="chip" type="button" data-tag="선물·디퓨저">선물·디퓨저</button><button class="chip" type="button" data-tag="침실·난방">침실·난방</button><button class="chip" type="button" data-tag="자취·조명">자취·조명</button><button class="chip" type="button" data-tag="제습·결로">제습·결로</button><button class="chip" type="button" data-tag="거실·카펫">거실·카펫</button><button class="chip" type="button" data-tag="손님맞이">손님맞이</button><button class="chip" type="button" data-tag="주방·기름때">주방·기름때</button><button class="chip" type="button" data-tag="데스크·선정리">데스크·선정리</button><button class="chip" type="button" data-tag="창문·문틈">창문·문틈</button><button class="chip" type="button" data-tag="옷장·수납">옷장·수납</button><button class="chip" type="button" data-tag="현관·신발장">현관·신발장</button><button class="chip" type="button" data-tag="냉장고">냉장고</button><button class="chip" type="button" data-tag="싱크대">싱크대</button><button class="chip" type="button" data-tag="욕실">욕실</button><button class="chip" type="button" data-tag="빨래">빨래</button><button class="chip" type="button" data-tag="먼지·털">먼지·털</button><button class="chip" type="button" data-tag="온열">온열</button><button class="chip" type="button" data-tag="가습기">가습기</button><button class="chip" type="button" data-tag="보풀제거기">보풀제거기</button><button class="chip" type="button" data-tag="전기그릴">전기그릴</button></div>
-  </div>
-</div>
-
-<main class="wrap">
-  <p class="meta-line"><span id="count">전체 27편 · 53개 상품</span><span class="asof">· 가격은 각 영상 게시일 기준</span></p>
-__PRODUCTS__
-  <div class="empty" id="empty"><b>찾는 상품이 없어요</b>다른 단어로 검색하거나 ‘전체’를 눌러보세요.</div>
-  <a class="xlink xlink-end" href="en/">
-    <span class="k">EN</span>
-    <span class="t">US 2026 계산기 5종 — overtime · hourly · sales tax · loan · compound <b>보기</b></span>
-    <span class="ar" aria-hidden="true">→</span>
-  </a>
-  <a class="xlink xlink-end" href="calc/">
-    <span class="k">계산기</span>
-    <span class="t">연말정산·퇴직금·4대보험·대출이자, 2026 계산기 12선 <b>보기</b></span>
-    <span class="ar" aria-hidden="true">→</span>
-  </a>
-</main>
-
 <footer>
   <div class="wrap">
     <div class="f-top">
@@ -330,11 +422,11 @@ __PRODUCTS__
       <a href="https://www.youtube.com/@lifechange_pick" target="_blank" rel="noopener"><span aria-hidden="true">📺</span>@lifechange_pick</a>
       <a href="https://www.threads.com/@piem92" target="_blank" rel="noopener"><span aria-hidden="true">🧵</span>스레드 @piem92</a>
     </nav>
-    <p><b>상품 안내</b> — 이 페이지는 채널 영상 EP.01~EP.27에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
+    <p><b>상품 안내</b> — 이 페이지는 최신 번호별 픽(01번)과 채널 영상 EP.01~EP.27에 소개한 상품을 다시 찾아보기 쉽게 모은 안내 페이지입니다.</p>
     <p><b>계산기 안내</b> — 계산기는 모두 브라우저에서만 동작하며 입력값을 서버로 보내지 않습니다. 결과는 참고용 추정치입니다.</p>
     <p><b>쿠팡 파트너스 고지</b> — 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p><b>면책</b> — 상품 정보·가격·재고·상품평 수는 쿠팡 판매 페이지 기준이며 시점에 따라 달라질 수 있습니다. 구매 결정과 책임은 구매자에게 있습니다.</p>
-    <p class="f-meta">최종 업데이트 2026-12-09 · © 2026 생활 꿀템 Pick</p>
+    <p class="f-meta">최종 업데이트 2026-12-21 · © 2026 생활 꿀템 Pick</p>
   </div>
 </footer>
 
@@ -342,9 +434,32 @@ __PRODUCTS__
 (function(){
   var q=document.getElementById('q'), clearBtn=document.getElementById('clear'),
       count=document.getElementById('count'), empty=document.getElementById('empty'),
+      archive=document.getElementById('archive'),
       cards=[].slice.call(document.querySelectorAll('.card')),
       chips=[].slice.call(document.querySelectorAll('.chip')),
       tag='전체';
+
+  // ── 채널별 쿠팡 링크 자동 분기 (?ch=yt|ig|th · 기본값 lifechangeyt) ──
+  var COUPANG={
+    '01':{
+      yt:'https://link.coupang.com/a/jEi5PxIEPA', // lifechangeyt
+      ig:'https://link.coupang.com/a/jEi9IuRfLo', // piem92ig
+      th:'https://link.coupang.com/a/jEi77UpbzM'  // piem92th
+    }
+  };
+  var CH={yt:'yt',youtube:'yt',lifechangeyt:'yt',ig:'ig',instagram:'ig',piem92ig:'ig',th:'th',threads:'th',piem92th:'th'};
+  var ch='yt';
+  try{
+    var m=(location.search||'').match(/[?&]ch=([^&#]*)/i);
+    var raw=m?decodeURIComponent(m[1]).toLowerCase():'';
+    if(CH[raw]) ch=CH[raw];
+  }catch(e){}
+  [].slice.call(document.querySelectorAll('[data-coupang]')).forEach(function(a){
+    var set=COUPANG[a.getAttribute('data-coupang')];
+    if(set) a.href=set[ch]||set.yt;
+  });
+
+  function openArchive(){ if(archive && !archive.open) archive.open=true; }
 
   function norm(s){return (s||'').toLowerCase().replace(/\\s+/g,' ').trim();}
 
@@ -364,6 +479,7 @@ __PRODUCTS__
   }
 
   q.addEventListener('input', function(){
+    openArchive();
     if(q.value.trim() && tag!=='전체'){
       tag='전체';
       chips.forEach(function(c){c.classList.toggle('is-on', c.dataset.tag==='전체');});
@@ -373,6 +489,7 @@ __PRODUCTS__
   clearBtn.addEventListener('click', function(){q.value='';q.focus();apply();});
   chips.forEach(function(ch){
     ch.addEventListener('click', function(){
+      openArchive();
       tag=ch.dataset.tag;
       chips.forEach(function(c){c.classList.toggle('is-on', c===ch);});
       ch.scrollIntoView({block:'nearest',inline:'nearest'});
@@ -384,6 +501,7 @@ __PRODUCTS__
   if(h){
     var el=document.getElementById('ep'+h[1]);
     if(el){
+      openArchive();
       el.scrollIntoView({block:'start'});
       el.classList.add('flash');
       setTimeout(function(){el.classList.remove('flash');},1800);
